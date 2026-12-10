@@ -1,0 +1,3502 @@
+[
+  {
+    "source_text": "TSUNG SAU LANE EAST",
+    "target_text": "松秀東街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YI NGA DRIVE",
+    "target_text": "怡雅路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PAK KONG ROAD",
+    "target_text": "北港路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAN CHEUNG ROAD",
+    "target_text": "躉場路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG PO ROAD",
+    "target_text": "康寶路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NAM PIN WAI 4TH LANE",
+    "target_text": "南邊圍四里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WA TAI ROAD",
+    "target_text": "華泰路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI PAK TIN STREET",
+    "target_text": "大白田街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN CHONG STREET",
+    "target_text": "電廠街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WING TAK STREET",
+    "target_text": "永德街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TAI PO ROAD",
+    "target_text": "大埔道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KA NING PATH",
+    "target_text": "嘉寧徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NGAU CHI WAN STREET",
+    "target_text": "牛池灣街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN YING ROAD",
+    "target_text": "天影路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TREATMENT PLANT ROAD",
+    "target_text": "除鹽系統道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CASTLE PEAK ROAD - TSUEN WAN",
+    "target_text": "青山公路 － 荃灣段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MO YING ROAD",
+    "target_text": "武英路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SUI FUNG LANE",
+    "target_text": "穗豐里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HO KING STREET",
+    "target_text": "好景街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUEN YUEN ROAD WEST",
+    "target_text": "泉源道西",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWAI TING ROAD",
+    "target_text": "葵定路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MAPLE GARDENS 2ND STREET",
+    "target_text": "碧豪苑第二街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUN FUNG STREET",
+    "target_text": "順風街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIEN POA STREET",
+    "target_text": "天寶街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PING KWAI ROAD",
+    "target_text": "屏葵路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MUI SHU HANG ROAD",
+    "target_text": "梅樹坑路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN HAU ROAD",
+    "target_text": "天后路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUM WAN PIER DRIVE",
+    "target_text": "深灣碼頭徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WESTERN FIRE SERVICES STREET",
+    "target_text": "西消防街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TENTH STREET TAI WAI",
+    "target_text": "大圍第十街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FU KONG SHAN ROAD",
+    "target_text": "富崗山路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAH KING STREET",
+    "target_text": "華景街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWUN TONG ROAD",
+    "target_text": "觀塘道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SOUTH HORIZON DRIVE",
+    "target_text": "海怡路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG LEE STREET",
+    "target_text": "祥利街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON YIP STREET",
+    "target_text": "安業街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KENG HAU LANE",
+    "target_text": "徑口里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO MING LANE",
+    "target_text": "蒲明里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HART AVENUE",
+    "target_text": "赫德道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "YAU POK ROAD",
+    "target_text": "攸壆路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CATERING ROAD WEST",
+    "target_text": "航膳西路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO LO CHE PATH",
+    "target_text": "菠蘿輋徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA LO WAN TSUEN 2ND LANE",
+    "target_text": "沙螺灣村第二街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI TAU LENG 3RD LANE",
+    "target_text": "大頭嶺第三巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK SECTION L, 5TH STREET",
+    "target_text": "錦?花園L段第五街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HANG KWAI STREET",
+    "target_text": "恆貴街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YAN WO LANE",
+    "target_text": "人和里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MAN FAI STREET",
+    "target_text": "民輝街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "MUN HAU TSUEN LANE No.9",
+    "target_text": "門口村第九巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI HOM ROAD",
+    "target_text": "大磡道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUNG SING ROAD",
+    "target_text": "東勝道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHENZHEN BAY BRIDGE",
+    "target_text": "深圳灣公路大橋",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK SECTION B, 4TH STREET",
+    "target_text": "錦?花園Ｂ段第四街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WING KUT STREET",
+    "target_text": "永吉街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWAI TSUI STREET",
+    "target_text": "貴翠街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG WAH STREET",
+    "target_text": "昌華街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN TSZ ROAD",
+    "target_text": "天慈路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KA HING ROAD",
+    "target_text": "嘉慶路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "WO ON LANE",
+    "target_text": "和安里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "LIU POK 3RD LANE",
+    "target_text": "料壆第三巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SEVENTH STREET TAI WAI",
+    "target_text": "大圍第七街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING TSUEN ROAD",
+    "target_text": "青荃路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI PEI SQUARE",
+    "target_text": "大陂坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LOK KWAN STREET",
+    "target_text": "樂群街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YU LOK LANE",
+    "target_text": "餘樂里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HAU FOOK STREET",
+    "target_text": "厚福街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO HEUNG STREET",
+    "target_text": "寶鄉街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HAI TAN STREET",
+    "target_text": "海壇街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOI FAN ROAD",
+    "target_text": "海帆道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SEAVIEW PROMENADE",
+    "target_text": "麗海堤岸路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SILVER TERRACE ROAD",
+    "target_text": "銀臺路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWU TUNG SOUTH ROAD",
+    "target_text": "古洞南路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "EWIN WAY",
+    "target_text": "依榮徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAP MUN HOI PONG STREET",
+    "target_text": "塔門海傍街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SKY PLAZA ROAD CENTRAL",
+    "target_text": "翔天中路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MEI MUN LANE",
+    "target_text": "美滿里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FACTORY STREET",
+    "target_text": "工廠街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MUI HING STREET",
+    "target_text": "梅馨街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWAI LUEN ROAD",
+    "target_text": "葵聯路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "GILMAN'S BAZAAR",
+    "target_text": "機利文新街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUEN ON LANE",
+    "target_text": "屯安里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSO KUNG STREET",
+    "target_text": "曹公街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MORRISON HILL ROAD",
+    "target_text": "摩理臣山道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FIFE STREET",
+    "target_text": "快富街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOLLY ROAD",
+    "target_text": "冬青道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LOI TUNG SIXTH LANE",
+    "target_text": "萊洞第六巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "DAI SHUN STREET",
+    "target_text": "大順街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUK LAU AVENUE",
+    "target_text": "綠柳路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FU NING STREET",
+    "target_text": "富寧街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LIU POK 1ST LANE",
+    "target_text": "料壆第一巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAH HONG STREET",
+    "target_text": "華康街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWAI SHING CIRCUIT",
+    "target_text": "葵盛圍",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MONG WING STREET",
+    "target_text": "望榮街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA TSUI ROAD",
+    "target_text": "沙嘴道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TAI PO ROAD - SHA TIN",
+    "target_text": "大埔公路 － 沙田段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "GRAMPIAN ROAD",
+    "target_text": "嘉林邊道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YU ON STREET",
+    "target_text": "漁安街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ST STEPHEN'S LANE",
+    "target_text": "聖士提反里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YEE KUK STREET",
+    "target_text": "醫局街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "BATTERY PATH",
+    "target_text": "炮台里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEUNG PAK TSUEN LANE NO. 4",
+    "target_text": "上北村第四巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FONG WAH LANE",
+    "target_text": "芳華里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEK TAU STREET",
+    "target_text": "石頭街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TSING YIP STREET",
+    "target_text": "青葉街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KING YIN LANE",
+    "target_text": "敬賢里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HEALTHY STREET CENTRAL",
+    "target_text": "健康中街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CYPRESS DRIVE",
+    "target_text": "龍柏徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN WAH ROAD",
+    "target_text": "天華路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PAK SHING KOK ROAD",
+    "target_text": "百勝角路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "EASTERN HOSPITAL ROAD",
+    "target_text": "東院道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YEE SHING LANE",
+    "target_text": "怡盛里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG LOK YUEN TWENTY-SEVENTH STREET",
+    "target_text": "康樂園第二十七街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PING LAI PATH",
+    "target_text": "屏麗徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG WOO LANE",
+    "target_text": "祥和里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "INSPIRATION DRIVE",
+    "target_text": "迪欣路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "BOUNDARY STREET",
+    "target_text": "界限街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI TAU LENG 6TH LANE",
+    "target_text": "大頭嶺第六巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LOTUS PATH",
+    "target_text": "荷花徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YIN TSE LANE",
+    "target_text": "燕子里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAM MUN TSAI ROAD",
+    "target_text": "三門仔路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PAK TIN PAR STREET",
+    "target_text": "白田壩街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAH TING STREET",
+    "target_text": "華庭街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG SHA WAN PATH",
+    "target_text": "長沙灣徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEK YING PATH",
+    "target_text": "石英徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YUEN YEUNG LANE SOUTH",
+    "target_text": "遠洋里南",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YI LOK PATH",
+    "target_text": "怡樂徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUNG TAU WAI SAN TSUEN 3RD LANE",
+    "target_text": "東頭圍新村三巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG MOU STREET",
+    "target_text": "長茂街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PRICE ROAD",
+    "target_text": "裴樂士道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA TAU KOK ROAD - MA MEI HA",
+    "target_text": "沙頭角公路 － 馬尾下段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HANG SHUN STREET",
+    "target_text": "恆信街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KA WO STREET",
+    "target_text": "嘉禾街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HA YEUNG SAN TSUEN ROAD",
+    "target_text": "下洋新村路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG LOK YUEN TWELFTH STREET",
+    "target_text": "康樂園第十二街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NEUCHATEL AVENUE",
+    "target_text": "納沙泰爾大道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON WAN ROAD",
+    "target_text": "安運道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "SWEET GUM ROAD",
+    "target_text": "楓香路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CENTRAL-WANCHAI BYPASS TUNNEL",
+    "target_text": "中環及灣仔繞道隧道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NAM NING STREET",
+    "target_text": "南寧街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "SHA HO ROAD",
+    "target_text": "沙河路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA LAN ROAD",
+    "target_text": "沙欄路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWOK HING LANE",
+    "target_text": "郭興里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN FRANCISCO AVENUE",
+    "target_text": "聖梵哥徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LIU POK 8TH LANE",
+    "target_text": "料壆第八巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WALNUT STREET",
+    "target_text": "合桃街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YACHT STREET",
+    "target_text": "帆船街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LO WAI LANE",
+    "target_text": "老圍里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HING LUNG LANE EAST",
+    "target_text": "興隆東街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON LAI STREET",
+    "target_text": "安麗街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HANG FU STREET",
+    "target_text": "恆富街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YAU MA HOM ROAD",
+    "target_text": "油麻磡路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LOK HA SQUARE",
+    "target_text": "樂霞坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "ON PONG ROAD",
+    "target_text": "安邦路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEK WAI KOK ROAD",
+    "target_text": "石圍角路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAI YUEN TERRACE",
+    "target_text": "繼園臺",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUN PIN STREET",
+    "target_text": "圳邊街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUEN MUN ROAD",
+    "target_text": "屯門公路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TUEN HING ROAD",
+    "target_text": "屯興路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO SHEUNG TSUEN LANE No.30",
+    "target_text": "莆上村第三十巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TUNG TAU WAI SAN TSUEN 2ND LANE",
+    "target_text": "東頭圍新村二巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAN MING STREET",
+    "target_text": "山明街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEUNG HEUNG ROAD",
+    "target_text": "上鄉道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "QUARRY BAY STREET",
+    "target_text": "?魚涌街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C4",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "LOK WO STREET",
+    "target_text": "樂和街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "DUDDELL STREET",
+    "target_text": "都爹利街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TREGUNTER PATH",
+    "target_text": "地利根德里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA LEK HIGHWAY",
+    "target_text": "沙瀝公路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUEN SHUN STREET",
+    "target_text": "屯順街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHOI TIP STREET",
+    "target_text": "彩蝶街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "AUSTIN ROAD WEST",
+    "target_text": "柯士甸道西",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI PO SHUI WO ROAD",
+    "target_text": "大埔水窩路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI YUEN TSUEN LANE No.6",
+    "target_text": "大元村第六巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KA FU CLOSE",
+    "target_text": "嘉富坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MACDONNELL ROAD",
+    "target_text": "麥當勞道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "DUNG FAT STREET",
+    "target_text": "登發街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "GENEVA EAST AVENUE",
+    "target_text": "日內瓦大道東",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TSING SAN PATH",
+    "target_text": "青新徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TO WAN LANE",
+    "target_text": "杜雲里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "DOCK STREET",
+    "target_text": "船澳街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "DAI HEI STREET",
+    "target_text": "大喜街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HUNG SHUI KIU TIN SAM ROAD",
+    "target_text": "洪水橋田心路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FU FAT LANE",
+    "target_text": "富發里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "WING YIP STREET",
+    "target_text": "榮業街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAK HOI STREET",
+    "target_text": "德海街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "STANLEY NEW STREET",
+    "target_text": "赤柱新街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MAN SIU STREET",
+    "target_text": "民兆街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MOORSOM ROAD",
+    "target_text": "睦誠道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUEN WO ROAD",
+    "target_text": "聯和道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAN PUI HO EAST ROAD",
+    "target_text": "山貝河東路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUNG KUI ROAD",
+    "target_text": "龍駒道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "EXPO DRIVE EAST",
+    "target_text": "博覽道東",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SUPREME COURT ROAD",
+    "target_text": "法院道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LI SING STREET",
+    "target_text": "李陞街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CASTLE PEAK ROAD - CHAU TAU",
+    "target_text": "青山公路 － 洲頭段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "CHUNG LING LANE",
+    "target_text": "松嶺里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LOOKOUT LINK",
+    "target_text": "瞭望里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "STANLEY BEACH ROAD",
+    "target_text": "赤柱灘道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUEN HING STREET",
+    "target_text": "聯興街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN WAN HILL ROAD",
+    "target_text": "田灣山道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ISLAND HOUSE LANE",
+    "target_text": "元洲仔里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C4",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "BEL-AIR RISE",
+    "target_text": "貝沙徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MAN LAI ROAD",
+    "target_text": "文禮路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NAM LONG SHAN ROAD",
+    "target_text": "南朗山道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "UNIVERSAL GATE ROAD",
+    "target_text": "普門路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAM TAI ROAD",
+    "target_text": "錦泰路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSUI LAM ROAD",
+    "target_text": "翠琳路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PILKEM STREET",
+    "target_text": "庇利金街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PENG CHAU WING ON STREET",
+    "target_text": "坪洲永安街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CUMBERLAND ROAD",
+    "target_text": "金巴倫道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN FUI STREET",
+    "target_text": "新灰街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWONG HON TERRACE",
+    "target_text": "光漢臺",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK ROAD EAST",
+    "target_text": "錦?大道東",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C4",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "MEI KING STREET",
+    "target_text": "美景街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA KOK MEI SIXTH LANE",
+    "target_text": "沙角尾村六巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING LUN ROAD",
+    "target_text": "青麟路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUN YAT STREET",
+    "target_text": "駿日街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHI KA LANE",
+    "target_text": "置嘉里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEUNG HING STREET",
+    "target_text": "常興街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YUEN SHIN ROAD",
+    "target_text": "完善路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YING HO ROAD",
+    "target_text": "映河路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK SECTION F, 5TH STREET",
+    "target_text": "錦?花園Ｆ段第五街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI HANG DRIVE",
+    "target_text": "大坑徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "WAH FAT STREET",
+    "target_text": "華發街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YEE KUK WEST STREET",
+    "target_text": "醫局西街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WANG TAK STREET",
+    "target_text": "宏德街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YAU YEE LANE",
+    "target_text": "由義里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHI FU ROAD",
+    "target_text": "置富道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FUNG NAM LANE",
+    "target_text": "鳳南里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAM WAT ROAD",
+    "target_text": "深屈道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LEI YUE MUN PATH",
+    "target_text": "鯉魚門徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "KA YAN STREET",
+    "target_text": "嘉恩街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KONG TAI ROAD",
+    "target_text": "江大路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI PO ROAD - MA LIU SHUI",
+    "target_text": "大埔公路 － 馬料水段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG TAT PATH",
+    "target_text": "康達徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAI FAT STREET",
+    "target_text": "荔發街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CATALINA AVENUE",
+    "target_text": "卡連拿徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SKY CITY ROAD",
+    "target_text": "航天城路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHELTER STREET",
+    "target_text": "信德街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CONNAUGHT ROAD CENTRAL",
+    "target_text": "干諾道中",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TUNG FUK ROAD",
+    "target_text": "同福路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAI WAH STREET",
+    "target_text": "啟華街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAM PO ROAD",
+    "target_text": "錦莆路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HEUNG CHUNG ROAD",
+    "target_text": "響鐘路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "DRAKE STREET",
+    "target_text": "德立街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "DISCOVERY PEAK ROAD",
+    "target_text": "愉峰道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "DRAGON TERRACE",
+    "target_text": "金龍臺",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAI CHING STREET",
+    "target_text": "西菁街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TSAN TUEN ROAD",
+    "target_text": "贊端路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOI FOO STREET",
+    "target_text": "海富街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MUK YUEN STREET",
+    "target_text": "沐元街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAI LAI ROAD",
+    "target_text": "啟禮道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN KWONG ROAD",
+    "target_text": "天光道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ICE HOUSE STREET",
+    "target_text": "雪廠街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TRAMWAY PATH",
+    "target_text": "纜車徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUN CHEONG STREET",
+    "target_text": "順昌街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA KOK MEI FIFTH LANE",
+    "target_text": "沙角尾村五巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUN SHIN ROAD",
+    "target_text": "真善路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING FAT STREET",
+    "target_text": "青發街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WATERFRONT AVENUE",
+    "target_text": "迎海路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOP CHOI STREET",
+    "target_text": "合財街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LING HONG ROAD",
+    "target_text": "靈康路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI WO SERVICE ROAD WEST",
+    "target_text": "大窩西支路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TIN YAN ROAD",
+    "target_text": "天恩路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "SHEUNG NING ROAD",
+    "target_text": "常寧路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAM TSIN SOUTH ROAD",
+    "target_text": "金錢南路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SKY CITY ROAD EAST",
+    "target_text": "航天城東路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PARK AVENUE",
+    "target_text": "園林大道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUEN ON ROAD",
+    "target_text": "全安路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WANG YIP STREET WEST",
+    "target_text": "宏業西街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WING TAI ROAD",
+    "target_text": "永泰道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CAUSEWAY ROAD",
+    "target_text": "高士威道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WONG MA KOK ROAD",
+    "target_text": "黃麻角道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MA LING PATH",
+    "target_text": "馬鈴徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "BELFRAN ROAD",
+    "target_text": "巴芬道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "EIGHTH STREET TAI WAI",
+    "target_text": "大圍第八街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO LUN STREET",
+    "target_text": "寶輪街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PRINCE EDWARD ROAD EAST",
+    "target_text": "太子道東",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HUNG CHEUNG ROAD",
+    "target_text": "洪祥路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NG WO ROAD",
+    "target_text": "五和路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWUN FUNG STREET",
+    "target_text": "冠峰街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAM WAH STREET",
+    "target_text": "臨華街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KIN SAN LANE",
+    "target_text": "建新里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUNG WO ROAD",
+    "target_text": "龍和道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON SHAN LANE",
+    "target_text": "鞍山里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAN TAU KOK LANE",
+    "target_text": "運頭角里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI YUEN TSUEN LANE No.5",
+    "target_text": "大元村第五巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN SAU STREET",
+    "target_text": "新秀街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FU KIN STREET",
+    "target_text": "富健街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHAP WAI KON STREET",
+    "target_text": "插桅杆街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEK KU STREET",
+    "target_text": "石鼓街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "STAFFORD ROAD",
+    "target_text": "施他佛道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FRASER RISE",
+    "target_text": "符理善徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAI KING HILL ROAD",
+    "target_text": "荔景山路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "OLD MAIN STREET, ABERDEEN",
+    "target_text": "香港仔舊大街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C4",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KO SHEUNG ROAD",
+    "target_text": "高上路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "BRAEMAR HILL ROAD",
+    "target_text": "寶馬山道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN KAI SHI LANE",
+    "target_text": "新街市里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI MEI TUK ROAD",
+    "target_text": "大美督路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK 5TH STREET RIVER NORTH",
+    "target_text": "錦?花園河北第五街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SUI CHEUNG STREET",
+    "target_text": "瑞祥街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG SHEK ROAD",
+    "target_text": "長碩路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN LAU STREET",
+    "target_text": "新樓街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING SHAN SQUARE",
+    "target_text": "青山坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "BOULEVARD DE MER",
+    "target_text": "愛琴道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAK WAH STREET",
+    "target_text": "德華街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAI SHING STREET",
+    "target_text": "啟成街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SECOND LANE",
+    "target_text": "第二巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "COAL YARD ROAD",
+    "target_text": "煤場道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAK MAN STREET",
+    "target_text": "德民街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUN WO LANE",
+    "target_text": "敦和里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA KOK MEI ELEVENTH LANE",
+    "target_text": "沙角尾村十一巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN WAI STREET",
+    "target_text": "新圍街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAN HA ROAD",
+    "target_text": "山下路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TONG CHUN STREET",
+    "target_text": "唐俊街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MURRAY ROAD",
+    "target_text": "苗力賢路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "LUNG SUM AVENUE",
+    "target_text": "龍琛路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PAK SHE BACK STREET",
+    "target_text": "北社後街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LONG NGAI PATH",
+    "target_text": "朗藝徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "AIRPORT EXPO BOULEVARD",
+    "target_text": "航展道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN FUNG AVENUE",
+    "target_text": "新豐路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WETLAND PARK ROAD",
+    "target_text": "濕地公園路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SELKIRK ROAD",
+    "target_text": "西谷道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "JERVOIS STREET",
+    "target_text": "蘇杭街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NATHAN ROAD",
+    "target_text": "彌敦道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUEN KWAI ROAD",
+    "target_text": "屯貴路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAN SHAM ROAD",
+    "target_text": "新深路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEUNG HONG STREET",
+    "target_text": "常康街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TA HO TUN ROAD",
+    "target_text": "打蠔墩路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "THIRD SKY STREET",
+    "target_text": "航天城第三街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO LEUNG LANE",
+    "target_text": "蒲良里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG CHAU BEACH ROAD",
+    "target_text": "長洲東堤路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MING YIN ROAD",
+    "target_text": "銘賢路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "LOK SHUN PATH",
+    "target_text": "樂信徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HO CHUNG SIXTH LANE",
+    "target_text": "蠔涌村六巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING WUI STREET",
+    "target_text": "青匯街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "YI PEI CHUN ROAD",
+    "target_text": "二陂圳路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAT CHEE AVENUE",
+    "target_text": "達之路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUN CHING STREET",
+    "target_text": "順清街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHING PING STREET",
+    "target_text": "昇平街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG TING ROAD",
+    "target_text": "康定路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO SHEUNG TSUEN LANE No.28",
+    "target_text": "莆上村第二十八巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FUK LOK PATH",
+    "target_text": "福樂徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAP PIN LONG MIDDLE LANE",
+    "target_text": "甲邊朗中里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHOUSON HILL ROAD WEST",
+    "target_text": "壽臣山道西",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAT YAN SQUARE",
+    "target_text": "達仁坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUNG TSZ ROAD",
+    "target_text": "洞梓路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAI LOI TSUEN LANE 2",
+    "target_text": "圍內村第二巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FA YUEN STREET",
+    "target_text": "花園街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "STADIUM PATH",
+    "target_text": "大球場徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "PO YAN STREET",
+    "target_text": "普仁街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "VINEYARD BOULEVARD",
+    "target_text": "酒莊大道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YAU MA PO STREET",
+    "target_text": "油麻莆街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "COTTON TREE DRIVE",
+    "target_text": "紅棉路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAN NAM ROAD",
+    "target_text": "山南路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUNG YAN STREET",
+    "target_text": "崇仁街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MAPLE GARDENS 4TH STREET",
+    "target_text": "碧豪苑第四街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "GILLIES AVENUE SOUTH",
+    "target_text": "機利士南路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHEUNG HEI STREET",
+    "target_text": "雙喜街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "KAM HANG ROAD",
+    "target_text": "金坑路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LIU POK ROAD",
+    "target_text": "料壆路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NING YUEN STREET",
+    "target_text": "寧遠街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MUI TSZ LAM ROAD",
+    "target_text": "梅子林路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK SECTION J, 5TH STREET",
+    "target_text": "錦?花園J段第五街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO FUNG TERRACE",
+    "target_text": "寶豐台",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "UN CHAU STREET",
+    "target_text": "元州街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "HONG WING PATH",
+    "target_text": "康榮徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PAK TSZ LANE",
+    "target_text": "百子里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LI YUEN STREET EAST",
+    "target_text": "利源東街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HUNG CHI ROAD",
+    "target_text": "洪志路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YIN KONG SECOND LANE",
+    "target_text": "燕崗村第二巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAM TSIN 14TH LANE",
+    "target_text": "金錢第十四巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "STANLEY STREET",
+    "target_text": "士丹利街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAH KWAI ROAD",
+    "target_text": "華貴道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NGA CHEUNG ROAD",
+    "target_text": "雅翔道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAN POON PATH",
+    "target_text": "灣畔徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FIRST SKY STREET",
+    "target_text": "航天城第一街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YUET LUN STREET",
+    "target_text": "月輪街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CASTLE PEAK ROAD - MAI PO",
+    "target_text": "青山公路 － 米埔段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CEDAR PATH",
+    "target_text": "金松徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PARK GATE",
+    "target_text": "柏寧路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON KING STREET",
+    "target_text": "安景街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CULTURAL DRIVE",
+    "target_text": "文化道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO LOI STREET",
+    "target_text": "寶來街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO SHEUNG TSUEN LANE No.3",
+    "target_text": "莆上村第三巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KING'S PARK HILL ROAD",
+    "target_text": "京士柏山道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "PO HEUNG SQUARE",
+    "target_text": "寶鄉坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUNG LING STREET",
+    "target_text": "崇齡街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SIU SHEUNG ROAD",
+    "target_text": "小商路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MAN HOP PATH",
+    "target_text": "民合徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LEUNG CHOI LANE",
+    "target_text": "良才里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HANG HAU WING LUNG ROAD",
+    "target_text": "坑口永隆路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CASTLE PEAK ROAD - TAI LAM",
+    "target_text": "青山公路 － 大欖段",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "SMALL TRADERS NEW VILLAGE STREET 3",
+    "target_text": "小商新村三街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUI TONG ROAD",
+    "target_text": "翠塘路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MONG FAT STREET",
+    "target_text": "望發街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAI KEK STREET",
+    "target_text": "圍?街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "JORDAN PATH",
+    "target_text": "佐敦里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FO CHUN ROAD",
+    "target_text": "科進路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SIK ON STREET",
+    "target_text": "適安街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HAK PO STREET",
+    "target_text": "黑布街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG LOK YUEN NINETEENTH STREET",
+    "target_text": "康樂園第十九街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "IN KU LANE",
+    "target_text": "賢居里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "BAILEY STREET",
+    "target_text": "庇利街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWUN PING ROAD",
+    "target_text": "觀坪路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CAPE D'AGUILAR ROAD",
+    "target_text": "鶴咀道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "NO.2 BRIDGE",
+    "target_text": "二號橋",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHARP STREET EAST",
+    "target_text": "霎東街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TUNG CHEONG STREET",
+    "target_text": "東昌街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "UN FUK LANE",
+    "target_text": "元福里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOI WAN STREET",
+    "target_text": "海灣街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAU MING ROAD",
+    "target_text": "秀明道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MOUNT BUTLER ROAD",
+    "target_text": "畢拉山道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LEK YUEN STREET",
+    "target_text": "瀝源街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAM TSUEN HEUNG KUNG SHO ROAD",
+    "target_text": "林村鄉公所路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI TSOI YUEN ROAD",
+    "target_text": "大菜園路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAU CHUK YUEN ROAD",
+    "target_text": "秀竹園道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TSEUNG LAM HIGHWAY",
+    "target_text": "將藍公路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING YI HONG WAN ROAD",
+    "target_text": "青衣航運路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WAN YING STREET",
+    "target_text": "運盈街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HING YIN STREET",
+    "target_text": "興賢街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FESSENDEN ROAD",
+    "target_text": "范信達道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG KWAI ROAD",
+    "target_text": "長貴路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAM SHING ROAD",
+    "target_text": "林盛路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEONG HANG ROAD",
+    "target_text": "暢行道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LEGISLATIVE COUNCIL ROAD",
+    "target_text": "立法會道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "CHIK FUK STREET",
+    "target_text": "積福街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUNG CHAK ROAD",
+    "target_text": "龍澤路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HIN FAT LANE",
+    "target_text": "顯發里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOI PA STREET",
+    "target_text": "海壩街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HOK CHEUNG STREET",
+    "target_text": "鶴翔街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PO TIN LANE",
+    "target_text": "蒲田里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK SECTION C, 9TH STREET",
+    "target_text": "錦?花園Ｃ段第九街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C4",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TSUEN WAN MARKET STREET",
+    "target_text": "荃灣街市街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PERTH STREET",
+    "target_text": "巴富街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUEN ON STREET",
+    "target_text": "聯安街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "YUNG SHUE WAN PLAZA ROAD",
+    "target_text": "榕樹灣廣場路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WING LEE STREET",
+    "target_text": "永利街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CLINIC ROAD",
+    "target_text": "保健路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "PINERY ROAD WEST",
+    "target_text": "松濤西路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHING YAU ROAD",
+    "target_text": "清攸路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "WAI KING STREET",
+    "target_text": "偉景街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HA HEUNG ROAD",
+    "target_text": "下鄉道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SUI WAN ROAD",
+    "target_text": "萃雲路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAP PAT HEUNG INTERCHANGE",
+    "target_text": "十八鄉交匯處",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHAK YAN ROAD",
+    "target_text": "澤欣路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAI PO ROAD",
+    "target_text": "荔寶路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LAM LEE STREET",
+    "target_text": "臨利街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FUK YUEN STREET",
+    "target_text": "福元街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SAI KUNG MAIN STREET",
+    "target_text": "西貢正街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI OM ROAD",
+    "target_text": "大菴路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HONG LOK YUEN FIRST STREET",
+    "target_text": "康樂園第一街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHEUNG CHI LANE",
+    "target_text": "長智巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUNG LAM TERRACE",
+    "target_text": "東林台",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHAN TONG ROAD",
+    "target_text": "山塘路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KING'S ROAD",
+    "target_text": "英皇道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON PO ROAD",
+    "target_text": "安埔路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "TSING KWAI HIGHWAY",
+    "target_text": "青葵公路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUI LING ROAD",
+    "target_text": "翠嶺路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "STEWART ROAD",
+    "target_text": "史釗域道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C4",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "OLD PEAK ROAD",
+    "target_text": "舊山頂道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHING TAK STREET",
+    "target_text": "盛德街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "CHUNG SUM TSUEN LANE NO.3",
+    "target_text": "中心村第三巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TING ON STREET",
+    "target_text": "定安街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "EASTERN STREET",
+    "target_text": "東邊街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SIU LEK YUEN SECOND LANE",
+    "target_text": "小瀝源第二巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YAN SHING LANE",
+    "target_text": "欣盛里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YUEN LONG ON HING STREET",
+    "target_text": "元朗安興街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HA PAK TSUEN LANE No.1",
+    "target_text": "下北村第一巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "MURRAY ROAD",
+    "target_text": "美利道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHA KOK MEI FOURTH LANE",
+    "target_text": "沙角尾村四巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ELLIOT CRESCENT",
+    "target_text": "0",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C5",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUNG CHUNG WATERFRONT ROAD",
+    "target_text": "東涌海濱路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C3",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WATERFALL BAY ROAD",
+    "target_text": "瀑布灣道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI NAN STREET",
+    "target_text": "大南街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YUK NGA LANE",
+    "target_text": "毓雅里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "3RD LANE KEI LUN WAI",
+    "target_text": "麒麟圍３巷",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SURREY LANE",
+    "target_text": "舒梨道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSING YI HEUNG SZE WUI ROAD",
+    "target_text": "青衣鄉事會路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "ERS WEST ROAD",
+    "target_text": "緊急救援西路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "PENTLAND STREET",
+    "target_text": "品蘭街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TAI WAN TAU ROAD",
+    "target_text": "大環頭路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON HING LANE",
+    "target_text": "安興里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "WUI MAN ROAD",
+    "target_text": "匯民道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSOI TAK STREET",
+    "target_text": "載德街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "ON CHIT LANE",
+    "target_text": "安捷里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "SHUN NING ROAD",
+    "target_text": "順寧道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "FAIRVIEW PARK SECTION F, 1ST STREET",
+    "target_text": "錦?花園Ｆ段第一街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C2",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HIP WO LANE",
+    "target_text": "協和里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TUNG LO WAN HILL ROAD",
+    "target_text": "銅鑼灣山路",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "YU CHAU STREET",
+    "target_text": "汝州街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "LAI YAN LANE",
+    "target_text": "禮仁里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KAM WO BRIDGE",
+    "target_text": "錦和橋",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "Yes"
+  },
+  {
+    "source_text": "KING TUNG STREET",
+    "target_text": "瓊東街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LUEN CHEONG STREET",
+    "target_text": "聯昌街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KUI YAN LANE",
+    "target_text": "居仁里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KWONG FUNG LANE",
+    "target_text": "廣豐里",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "KIMBERLEY ROAD",
+    "target_text": "金巴利道",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "TSO KUNG SQUARE",
+    "target_text": "曹公坊",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "LILY PATH",
+    "target_text": "芙蓉徑",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  },
+  {
+    "source_text": "HING TIN STREET",
+    "target_text": "慶田街",
+    "source": "https://www.landsd.gov.hk/landsd_psi_data/SMO/data/PSI_Street%20Name_20230630.xml",
+    "category": "C1",
+    "human_checked": "no"
+  }
+]
