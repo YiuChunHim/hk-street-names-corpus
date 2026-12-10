@@ -23,11 +23,18 @@ footer{max-width:1180px;margin:0 auto;padding:0 18px 35px;color:var(--muted);fon
 <body>
 <header><h1 id="siteTitle">Hong Kong Street Names</h1><p id="siteSub">An English–Traditional Chinese corpus for exploring translation strategies in Hong Kong street names.</p>
 <nav>
-  <a href="#explore" data-page="explore" class="active">Explore</a>
-  <a href="#codebook" data-page="codebook">Codebook</a>
-  <a href="#report" data-page="report">Report</a>
-  <a href="#ai-declaration" data-page="ai-declaration">AI Use Declaration</a>
-</nav></header>
+  <a href="#explore" data-page="explore"
+     data-en="Explore" data-zh="資料探索">Explore</a>
+
+  <a href="#codebook" data-page="codebook"
+     data-en="Codebook" data-zh="分類手冊">Codebook</a>
+
+  <a href="#report" data-page="report"
+     data-en="Report" data-zh="學習報告">Report</a>
+
+  <a href="#ai-declaration" data-page="ai-declaration"
+     data-en="AI Use Declaration" data-zh="人工智能使用聲明">AI Use Declaration</a>
+</nav>
 <main>
 <section id="explore" class="page active">
 <div class="intro"><div><h2 id="exploreTitle">Explore the corpus</h2><div class="muted" id="exploreDesc">Search, filter, and compare the bilingual street-name records.</div></div><button id="langBtn">繁體中文</button></div>
@@ -129,7 +136,15 @@ $("export").onclick=exportCSV;$("langBtn").onclick=()=>{lang=lang==="en"?"zh":"e
 render()}
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("active",a.dataset.page===id));if(id==="explore")render()}
 function syncURL(){let u=new URL(location.href);["q","category","human_checked"].forEach(k=>u.searchParams.delete(k));if($("q").value.trim())u.searchParams.set("q",$("q").value.trim());if($("cat").value)u.searchParams.set("category",$("cat").value);if($("checked").value)u.searchParams.set("human_checked",$("checked").value);history.replaceState(null,"",u)}
-function applyLang(){let t=translations[lang];$("siteTitle").textContent=t.title;$("siteSub").textContent=t.sub;$("exploreTitle").textContent=t.explore;$("exploreDesc").textContent=t.desc;$("searchLabel").textContent=t.search;$("catLabel").textContent=t.cat;$("checkedLabel").textContent=t.checked;$("resetBtn").textContent=t.reset;$("totalLabel").textContent=t.total;$("checkedStatLabel").textContent=t.checkedStat;$("categoriesLabel").textContent=t.categories;$("langBtn").textContent=lang==="en"?"繁體中文":"English";render()}
+function applyLang(){
+  document.querySelectorAll("[data-en][data-zh]").forEach(el=>{
+    el.textContent = el.dataset[lang];
+  });
+
+  $("langBtn").textContent = lang==="en" ? "繁體中文" : "English";
+
+  render();
+}
 function getFiltered(){let q=$("q").value.trim().toLocaleLowerCase(),c=$("cat").value,h=$("checked").value;return DATA.filter(d=>(!q||(d.source_text+" "+d.target_text).toLocaleLowerCase().includes(q))&&(!c||d.category===c)&&(!h||d.human_checked.toLowerCase()===h))}
 function render(){filtered=getFiltered();$("totalStat").textContent=filtered.length;$("checkedStat").textContent=filtered.filter(d=>d.human_checked.toLowerCase()==="yes").length;$("categoriesStat").textContent=new Set(filtered.map(d=>d.category)).size;renderNetwork();renderCloud();renderHeatmap();renderTable()}
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
