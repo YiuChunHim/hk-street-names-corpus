@@ -79,46 +79,35 @@ footer{max-width:1180px;margin:0 auto;padding:0 18px 35px;color:var(--muted);fon
 <h3>7. Conclusion</h3>
 <p> ...</p>
 
-<h3> 7.Reflection </h3>
-<p>...</p>
- 
 
+<h3>7. Reflection</h3>
+<p>...</p>
+
+</section>
+
+<section id="ai-declaration" class="page pagecopy">
+  <h2>AI Use Declaration</h2>
+
+  <h3>1. Which AI tools you used, and the underlying LLM (model name and version, if you know it)</h3>
+  <p>[State the AI tools and models you used.]</p>
+
+  <h3>2. What you asked AI to do (e.g., collect data, clean data, write code, draft text)</h3>
+  <p>[Describe the tasks you asked AI to help with.]</p>
+
+  <h3>3. What you did yourself and what you checked by hand</h3>
+  <p>[Explain which parts you completed yourself and what you independently checked.]</p>
+
+  <h3>4. One or two example prompts that worked well</h3>
+  <ul>
+    <li>[Insert one example of a useful prompt.]</li>
+    <li>[Insert another example of a useful prompt.]</li>
+  </ul>
+
+  <h3>5. One thing AI got wrong, and how you noticed</h3>
+  <p>[Describe one AI error and explain how you identified it.]</p>
 </section>
 
 </main>
-  <h3>Which AI tools you used, and the underlying LLM (model name and version, if you know it)</h3>
-  <p>
-    [Explain which parts you completed yourself, such as selecting the topic,
-    collecting and checking the street-name records, making coding decisions,
-    reviewing the results, and evaluating the website.]
-  </p>
- 
-  <h3>What you asked AI to do (e.g., collect data, clean data, write code, draft text)</h3>
-  <p>
-    [Explain which parts you completed yourself, such as selecting the topic,
-    collecting and checking the street-name records, making coding decisions,
-    reviewing the results, and evaluating the website.]
-  </p>
- <h3> What you did yourself and what you checked by hand</h3>
-  <p>
-    [Explain which parts you completed yourself, such as selecting the topic,
-    collecting and checking the street-name records, making coding decisions,
-    reviewing the results, and evaluating the website.]
-  </p>
-
-  <h3> One or two example prompts that worked well</h3>
-  <p>
-    [Explain how you checked AI-generated information and code. Give one
-    example of an error or misleading suggestion from AI and explain how
-    you identified and corrected it.]
-  </p>
-
-  <h3>One thing AI got wrong, and how you noticed</h3>
-  <ul>
-    <li>[Insert one example of a prompt that was useful.]</li>
-    <li>[Insert another example of a prompt that was useful.]</li>
-  </ul>
-</section>
 <footer>Static corpus explorer · Data is loaded locally from <code>data.json</code>. Category and human-check counts are calculated from the corpus file.</footer>
 <script>
 let DATA=[], filtered=[], page=0, pageSize=25, sortKey="source_text", sortAsc=true, lang="en";
@@ -137,7 +126,7 @@ $("topN").oninput=renderNetwork;$("minWeight").oninput=()=>{$("minWeightVal").te
 document.querySelectorAll("th[data-sort]").forEach(th=>th.onclick=()=>{let k=th.dataset.sort;if(sortKey===k)sortAsc=!sortAsc;else{sortKey=k;sortAsc=true}renderTable()});
 $("prev").onclick=()=>{page=Math.max(0,page-1);renderTable()};$("next").onclick=()=>{page=Math.min(Math.ceil(filtered.length/pageSize)-1,page+1);renderTable()};
 $("export").onclick=exportCSV;$("langBtn").onclick=()=>{lang=lang==="en"?"zh":"en";applyLang()};
-setupReport();render()}
+render()}
 function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("active",a.dataset.page===id));if(id==="explore")render()}
 function syncURL(){let u=new URL(location.href);["q","category","human_checked"].forEach(k=>u.searchParams.delete(k));if($("q").value.trim())u.searchParams.set("q",$("q").value.trim());if($("cat").value)u.searchParams.set("category",$("cat").value);if($("checked").value)u.searchParams.set("human_checked",$("checked").value);history.replaceState(null,"",u)}
 function applyLang(){let t=translations[lang];$("siteTitle").textContent=t.title;$("siteSub").textContent=t.sub;$("exploreTitle").textContent=t.explore;$("exploreDesc").textContent=t.desc;$("searchLabel").textContent=t.search;$("catLabel").textContent=t.cat;$("checkedLabel").textContent=t.checked;$("resetBtn").textContent=t.reset;$("totalLabel").textContent=t.total;$("checkedStatLabel").textContent=t.checkedStat;$("categoriesLabel").textContent=t.categories;$("langBtn").textContent=lang==="en"?"繁體中文":"English";render()}
