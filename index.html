@@ -22,7 +22,12 @@ footer{max-width:1180px;margin:0 auto;padding:0 18px 35px;color:var(--muted);fon
 </head>
 <body>
 <header><h1 id="siteTitle">Hong Kong Street Names</h1><p id="siteSub">An English–Traditional Chinese corpus for exploring translation strategies in Hong Kong street names.</p>
-<nav><a href="#explore" data-page="explore" class="active">Explore</a><a href="#codebook" data-page="codebook">Codebook</a><a href="#report" data-page="report">Report writing</a></nav></header>
+<nav>
+  <a href="#explore" data-page="explore" class="active">Explore</a>
+  <a href="#codebook" data-page="codebook">Codebook</a>
+  <a href="#report" data-page="report">Report</a>
+  <a href="#ai-declaration" data-page="ai-declaration">AI Use Declaration</a>
+</nav></header>
 <main>
 <section id="explore" class="page active">
 <div class="intro"><div><h2 id="exploreTitle">Explore the corpus</h2><div class="muted" id="exploreDesc">Search, filter, and compare the bilingual street-name records.</div></div><button id="langBtn">繁體中文</button></div>
@@ -56,25 +61,64 @@ footer{max-width:1180px;margin:0 auto;padding:0 18px 35px;color:var(--muted);fon
 
 <p>The street name translations in Hong Kong are surprisingly interesting. As we know, there are lots of street names translated based on 4 different translation approaches. Phonetic, semantic, mixed, and Historical or conventional. Sometimes we can see some interesting names, like the English name of "錦綉大道" is "Fareview Park Road". This is not translated based on phonetic or semantic rules, but follows the name of "錦銹花園". This interested me a lot: to see the translation strategies of Hong Kong street names, to see when the government chooses to translate their semantic meaning and when they choose to follow the historical meanings, and to investigate how translation strategies are used in real-world place names.</p>
 
-<h3>2. Data and Methodology</h3>
+<h3>2. Background </h3>
 <p>在這裡寫你的 Methodology...</p>
 
-<h3>3. Analysis</h3>
+<h3>3. Gap </h3>
 <p>在這裡寫你的 Analysis...</p>
 
-<h3>4. Discussion</h3>
+<h3>4. Questions </h3>
 <p>在這裡寫你的 Discussion...</p>
 
-<h3>5. Conclusion</h3>
+<h3>5. Method </h3>
 <p>在這裡寫你的 Conclusion...</p>
 
-<h3>References</h3>
+<h3>6. Analysis</h3>
 <p>在這裡寫你的 References...</p>
 
-<h3>AI Use Declaration</h3>
-<p>在這裡寫你的 AI Use Declaration...</p>
+<h3>7. Conclusion</h3>
+<p> ...</p>
+
+<h3> 7.Reflection </h3>
+<p>...</p>
+ 
+
 </section>
+
 </main>
+  <h3>Which AI tools you used, and the underlying LLM (model name and version, if you know it)</h3>
+  <p>
+    [Explain which parts you completed yourself, such as selecting the topic,
+    collecting and checking the street-name records, making coding decisions,
+    reviewing the results, and evaluating the website.]
+  </p>
+ 
+  <h3>What you asked AI to do (e.g., collect data, clean data, write code, draft text)</h3>
+  <p>
+    [Explain which parts you completed yourself, such as selecting the topic,
+    collecting and checking the street-name records, making coding decisions,
+    reviewing the results, and evaluating the website.]
+  </p>
+ <h3> What you did yourself and what you checked by hand</h3>
+  <p>
+    [Explain which parts you completed yourself, such as selecting the topic,
+    collecting and checking the street-name records, making coding decisions,
+    reviewing the results, and evaluating the website.]
+  </p>
+
+  <h3> One or two example prompts that worked well</h3>
+  <p>
+    [Explain how you checked AI-generated information and code. Give one
+    example of an error or misleading suggestion from AI and explain how
+    you identified and corrected it.]
+  </p>
+
+  <h3>One thing AI got wrong, and how you noticed</h3>
+  <ul>
+    <li>[Insert one example of a prompt that was useful.]</li>
+    <li>[Insert another example of a prompt that was useful.]</li>
+  </ul>
+</section>
 <footer>Static corpus explorer · Data is loaded locally from <code>data.json</code>. Category and human-check counts are calculated from the corpus file.</footer>
 <script>
 let DATA=[], filtered=[], page=0, pageSize=25, sortKey="source_text", sortAsc=true, lang="en";
