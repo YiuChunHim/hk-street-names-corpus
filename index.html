@@ -73,13 +73,23 @@ footer{max-width:1180px;margin:0 auto;padding:0 18px 35px;color:var(--muted);fon
 <p>Hong Kong has a bilingual street naming system in which street names are presented in English first, followed by Chinese. These names provide an interesting subject for translation studies as they do not always follow the same translation approach. Some Chinese names are based on the pronunciation of the English names, while some translate based on the meaning of English, also some tends to follow the established local place names or historical figures and meaning. Therefore, when do we choose to translate with different strategies is the main question in this study.</p>
 
 <h3>3. Gap </h3>
-<p>在這裡寫你的 Analysis...</p>
+<p>Lack of corpus based of how English-Chinese street name are translated.
+Although phonetic and semantic translation explain most of the cases in translation choices, the question is unsolved, when do we translate it using phonetic or semantic. There are even some cases that are translated based on local or historical names. These cases make it difficult to classify street-name translations using only phonetic or semantic, and the hidden reason for choosing different strategies is yet to be found.
+Therefore, this study uses a corpus of 500 Hong Kong street names to classify the translation strategies and examine the patterns found in the English and Chinese versions; it also considers conventionalised translation as a separate approach.
+</p>
 
 <h3>4. Questions </h3>
-<p>在這裡寫你的 Discussion...</p>
+<p>1.	What translation strategies are used in Hong Kong street name translations?
+2.	Which translation strategies occur most frequently?
+3.	What are the patterns of translating street names?</p>
 
 <h3>5. Method </h3>
-<p>在這裡寫你的 Conclusion...</p>
+<p>The corpus is derived from the Ranavon dataset. A collection of translated Hong Kong street names from: https://renavon.com/data/govhk/hk_streets.
+This dataset contains 4584 rows, divided into seven columns: “district", “name_english”, "name_chinese”, “street_type”, “source_url”, “update_at”, “id”. To match the use of this project, I have kept only the English name, Chinese name and source. And I have added two columns, “category” and “human_checked”. This study focuses on four main categories , including C1 (Phonetic translation), C2(Semantic translation), C3(Mixed translation) and C4(Conventionalised translation), and one extra C5 (unknown) for outliners. Phonetic translation represents the pronunciation of the original name, translating directly like “Austin Road” as “柯士甸路”. Semantic translation conveys the meaning of the original name, like “Clinic Road” as “保健路” instead of “健力路”. Mixed translation combines both phonetic and semantic translation, such as “Shum Wan Pier Drive” as “深灣碼頭徑” instead of translating with phonetic or semantic, but both. Conventionalised translation follows established local or historical names, for example “Stewart Road” is the translated name of Dr. Frederick Stewart. 
+By using TAKE(SORTBY(A2:F4584, RANDARRAY(ROWS(A2:F4584))), 500), I get 500 random entries from the original dataset, and asked AI to follow my codebook to categorise the 500 records. Then I apply the same equation again, TAKE(SORTBY(A2:A501, RANDARRAY(ROWS(A2:A501))), 50) to retrieve 50 random records from the new 500 entries. 
+
+The 50 entries drawn are checked by me, and I found 6 errors. Take “FAIRVIEW PARK SECTION C, 9th STREET) as an example. Originally, ChatGPT said it is C2; however, “錦銹花園路” is named because of “錦銹花園”, instead of taking the semantic meaning, so it should be C4.  
+</p>
 
 <h3>6. Analysis</h3>
 <p>在這裡寫你的 References...</p>
