@@ -1,113 +1,666 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hong Kong Street Names | Translation Corpus</title>
+
 <style>
-:root{--ink:#18212f;--muted:#657184;--line:#dce2e9;--paper:#f6f7f9;--white:#fff;--accent:#315b78;--soft:#eaf1f5}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{background:#172b3a;color:#fff;padding:28px max(22px,calc((100% - 1180px)/2)) 22px}
-header h1{font-size:clamp(25px,4vw,36px);line-height:1.15;margin:0 0 8px}header p{margin:0;color:#d7e1e8;max-width:850px}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}nav a{color:#fff;text-decoration:none;padding:8px 12px;border:1px solid #526675;border-radius:7px;font-size:14px}nav a.active,nav a:hover{background:#fff;color:#172b3a}
-main{max-width:1180px;margin:24px auto;padding:0 18px 60px}.intro{display:flex;justify-content:space-between;gap:16px;align-items:end;flex-wrap:wrap;margin-bottom:18px}.intro h2{margin:0;font-size:24px}.muted,.caption{color:var(--muted)}.controls{display:grid;grid-template-columns:minmax(220px,2fr) repeat(2,minmax(150px,1fr)) auto;gap:10px;background:var(--white);border:1px solid var(--line);padding:14px;border-radius:12px;margin-bottom:16px}
-label{display:block;font-size:12px;color:var(--muted);font-weight:650;margin-bottom:5px}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;border:1px solid #cbd4de;border-radius:7px;padding:10px;background:#fff;color:var(--ink)}button,.btn{border:1px solid #b9c7d2;background:#fff;color:var(--ink);border-radius:7px;padding:9px 12px;cursor:pointer;text-decoration:none;display:inline-block}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}button:hover,.btn:hover{border-color:var(--accent)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.stat strong{display:block;font-size:25px}.stat span{font-size:13px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.panel h3{font-size:17px;margin:0 0 3px}.caption{font-size:12px;margin:0 0 12px}.wide{grid-column:1/-1}.viz{width:100%;min-height:235px;overflow:hidden}.viz svg{width:100%;height:auto;display:block}.viz .clickable{cursor:pointer}.viz .clickable:hover{opacity:.72}.viz-controls{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 10px}.viz-controls>div{min-width:120px;flex:1}.viz-controls input{padding:5px}
-.wordcloud{display:flex;align-items:center;justify-content:center;gap:9px 13px;flex-wrap:wrap;min-height:220px;padding:14px}.wordcloud button{border:0;background:transparent;padding:3px;color:var(--accent);font-weight:650}.wordcloud button:hover{text-decoration:underline}
-.table-wrap{overflow:auto;max-height:540px;border:1px solid var(--line);border-radius:8px}table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #e8edf1;vertical-align:top}th{position:sticky;top:0;background:#edf2f5;cursor:pointer;white-space:nowrap}td{min-width:110px}td:nth-child(1),td:nth-child(2){min-width:180px}.pill{display:inline-block;background:var(--soft);padding:2px 7px;border-radius:20px;font-size:12px}.table-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:13px}
-.page{display:none}.page.active{display:block}.pagecopy{max-width:850px}.pagecopy h3{margin-top:25px}.pagecopy li{margin:6px 0}.report-grid{display:grid;gap:14px}.report-grid textarea{min-height:130px;resize:vertical}.report-actions{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.notice{background:#fff8e8;border:1px solid #ead9a8;padding:12px;border-radius:8px;color:#5b4b20;font-size:13px}
-footer{max-width:1180px;margin:0 auto;padding:0 18px 35px;color:var(--muted);font-size:12px}
-@media(max-width:760px){.controls{grid-template-columns:1fr 1fr}.controls .search{grid-column:1/-1}.grid{grid-template-columns:1fr}.wide{grid-column:auto}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}}
+:root {
+  --ink:#18212f;
+  --muted:#657184;
+  --line:#dce2e9;
+  --paper:#f6f7f9;
+  --white:#fff;
+  --accent:#315b78;
+  --soft:#eaf1f5;
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+header {
+  background:#172b3a;
+  color:#fff;
+  padding:28px max(22px,calc((100% - 1180px)/2)) 22px;
+}
+
+header h1 {
+  font-size:clamp(25px,4vw,36px);
+  line-height:1.15;
+  margin:0 0 8px;
+}
+
+header p {
+  margin:0;
+  color:#d7e1e8;
+  max-width:850px;
+}
+
+nav {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  padding:8px 12px;
+  border:1px solid #526675;
+  border-radius:7px;
+  font-size:14px;
+}
+
+nav a.active,
+nav a:hover {
+  background:#fff;
+  color:#172b3a;
+}
+
+main {
+  max-width:1180px;
+  margin:24px auto;
+  padding:0 18px 60px;
+}
+
+.intro {
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  align-items:end;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+
+.intro h2 {
+  margin:0;
+  font-size:24px;
+}
+
+.muted,.caption { color:var(--muted); }
+
+.controls {
+  display:grid;
+  grid-template-columns:minmax(220px,2fr) repeat(2,minmax(150px,1fr)) auto;
+  gap:10px;
+  background:var(--white);
+  border:1px solid var(--line);
+  padding:14px;
+  border-radius:12px;
+  margin-bottom:16px;
+}
+
+label {
+  display:block;
+  font-size:12px;
+  color:var(--muted);
+  font-weight:650;
+  margin-bottom:5px;
+}
+
+input,select,textarea,button { font:inherit; }
+
+input,select,textarea {
+  width:100%;
+  border:1px solid #cbd4de;
+  border-radius:7px;
+  padding:10px;
+  background:#fff;
+  color:var(--ink);
+}
+
+button,.btn {
+  border:1px solid #b9c7d2;
+  background:#fff;
+  color:var(--ink);
+  border-radius:7px;
+  padding:9px 12px;
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-block;
+}
+
+button.primary {
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#fff;
+}
+
+button:hover,.btn:hover { border-color:var(--accent); }
+button:disabled { opacity:.4; cursor:not-allowed; }
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin:14px 0;
+}
+
+.stat {
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:14px;
+}
+
+.stat strong {
+  display:block;
+  font-size:25px;
+}
+
+.stat span {
+  font-size:13px;
+  color:var(--muted);
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+.panel {
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:16px;
+  min-width:0;
+}
+
+.panel h3 {
+  font-size:17px;
+  margin:0 0 3px;
+}
+
+.caption {
+  font-size:12px;
+  margin:0 0 12px;
+}
+
+.wide { grid-column:1/-1; }
+
+.viz {
+  width:100%;
+  min-height:235px;
+  overflow:hidden;
+}
+
+.viz svg {
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+.viz .clickable { cursor:pointer; }
+.viz .clickable:hover { opacity:.72; }
+
+.wordcloud {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px 13px;
+  flex-wrap:wrap;
+  min-height:220px;
+  padding:14px;
+}
+
+.wordcloud button {
+  border:0;
+  background:transparent;
+  padding:3px;
+  color:var(--accent);
+  font-weight:650;
+}
+
+.wordcloud button:hover { text-decoration:underline; }
+
+.table-wrap {
+  overflow:auto;
+  max-height:540px;
+  border:1px solid var(--line);
+  border-radius:8px;
+}
+
+table {
+  border-collapse:collapse;
+  width:100%;
+  font-size:13px;
+  background:#fff;
+}
+
+th,td {
+  text-align:left;
+  padding:9px 10px;
+  border-bottom:1px solid #e8edf1;
+  vertical-align:top;
+}
+
+th {
+  position:sticky;
+  top:0;
+  background:#edf2f5;
+  cursor:pointer;
+  white-space:nowrap;
+}
+
+td { min-width:110px; }
+td:nth-child(1),td:nth-child(2) { min-width:180px; }
+
+.pill {
+  display:inline-block;
+  background:var(--soft);
+  padding:2px 7px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+.table-foot {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:10px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.page { display:none; }
+.page.active { display:block; }
+
+.pagecopy { max-width:850px; }
+.pagecopy h3 { margin-top:25px; }
+.pagecopy li { margin:6px 0; }
+
+.notice {
+  background:#fff8e8;
+  border:1px solid #ead9a8;
+  padding:12px;
+  border-radius:8px;
+  color:#5b4b20;
+  font-size:13px;
+  margin-bottom:14px;
+}
+
+footer {
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 18px 35px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+@media(max-width:760px) {
+  .controls { grid-template-columns:1fr 1fr; }
+  .controls .search { grid-column:1/-1; }
+  .grid { grid-template-columns:1fr; }
+  .wide { grid-column:auto; }
+  .stats { grid-template-columns:1fr 1fr; }
+  .stats .stat:last-child { grid-column:1/-1; }
+}
 </style>
 </head>
+
 <body>
-<header><h1 id="siteTitle">Hong Kong Street Names</h1><p id="siteSub">An English–Traditional Chinese corpus for exploring translation strategies in Hong Kong street names.</p>
-<nav>
-  <a href="#explore" data-page="explore"
-     data-en="Explore" data-zh="資料探索">Explore</a>
 
-  <a href="#codebook" data-page="codebook"
-     data-en="Codebook" data-zh="分類手冊">Codebook</a>
+<header>
+  <h1 id="siteTitle"
+      data-en="Hong Kong Street Names"
+      data-zh="香港街道名稱">Hong Kong Street Names</h1>
 
-  <a href="#report" data-page="report"
-     data-en="Report" data-zh="學習報告">Report</a>
+  <p id="siteSub"
+     data-en="An English–Traditional Chinese corpus for exploring translation strategies in Hong Kong street names."
+     data-zh="用於探討香港街道名稱翻譯策略的英語—繁體中文語料庫。">
+    An English–Traditional Chinese corpus for exploring translation strategies in Hong Kong street names.
+  </p>
 
-  <a href="#ai-declaration" data-page="ai-declaration"
-     data-en="AI Use Declaration" data-zh="人工智能使用聲明">AI Use Declaration</a>
-</nav>
+  <nav>
+    <a href="#explore" data-page="explore"
+       data-en="Explore" data-zh="語料庫探索">Explore</a>
+
+    <a href="#visualisations" data-page="visualisations"
+       data-en="Visualisations" data-zh="數據視覺化">Visualisations</a>
+
+    <a href="#codebook" data-page="codebook"
+       data-en="Codebook" data-zh="分類手冊">Codebook</a>
+
+    <a href="#report" data-page="report"
+       data-en="Report" data-zh="學習報告">Report</a>
+
+    <a href="#ai-declaration" data-page="ai-declaration"
+       data-en="AI Use Declaration" data-zh="人工智能使用聲明">AI Use Declaration</a>
+  </nav>
+
+  <button id="langBtn" style="margin-top:12px">繁體中文</button>
 </header>
+
 <main>
+
+<!-- EXPLORE PAGE -->
+
 <section id="explore" class="page active">
-<div class="intro"><div><h2 id="exploreTitle">Explore the corpus</h2><div class="muted" id="exploreDesc">Search, filter, and compare the bilingual street-name records.</div></div><button id="langBtn">繁體中文</button></div>
-<div class="controls">
- <div class="search"><label for="q" id="searchLabel">Keyword search</label><input id="q" placeholder="Search English or Chinese street names…"></div>
- <div><label for="cat" id="catLabel">Category</label><select id="cat"><option value="">All categories</option><option>C1</option><option>C2</option><option>C3</option><option>C4</option><option>C5</option></select></div>
- <div><label for="checked" id="checkedLabel">Human checked</label><select id="checked"><option value="">All records</option><option value="yes">Yes</option><option value="no">No</option></select></div>
- <div style="align-self:end"><button id="resetBtn">Reset filters</button></div>
-</div>
-<div class="stats"><div class="stat"><strong id="totalStat">500</strong><span id="totalLabel">Records in current view</span></div><div class="stat"><strong id="checkedStat">50</strong><span id="checkedStatLabel">Human-checked records</span></div><div class="stat"><strong id="categoriesStat">5</strong><span id="categoriesLabel">Categories represented</span></div></div>
-<div class="grid">
- <article class="panel"><h3>1. Bilingual term network</h3><p class="caption">Question: Which English name elements are connected to which Chinese characters in the filtered records?</p><div class="viz-controls"><div><label for="topN">Number of English terms</label><input id="topN" type="range" min="4" max="18" value="10"></div><div><label for="minWeight">Minimum link frequency: <span id="minWeightVal">1</span></label><input id="minWeight" type="range" min="1" max="5" value="1"></div></div><div id="network" class="viz"></div></article>
- <article class="panel"><h3>2. Bilingual keyword cloud</h3><p class="caption">Question: Which English words and Chinese characters occur most often in the filtered street names?</p><div id="cloud" class="wordcloud"></div></article>
- <article class="panel wide"><h3>3. Category × human-check heat map</h3><p class="caption">Question: How are translation categories distributed between human-checked and unchecked records?</p><div id="heatmap" class="viz"></div></article>
- <article class="panel wide"><h3>Corpus table</h3><p class="caption">The table shows the same filtered records used by all three visualizations. Click a column heading to sort.</p><div class="table-wrap"><table><thead><tr><th data-sort="source_text">English street name ↕</th><th data-sort="target_text">Chinese street name ↕</th><th data-sort="category">Category ↕</th><th data-sort="human_checked">Human checked ↕</th></tr></thead><tbody id="tbody"></tbody></table></div><div class="table-foot"><span id="tableCount"></span><div><button id="prev">Previous</button> <button id="next">Next</button> <button id="export">Export filtered CSV</button></div></div></article>
-</div>
+
+  <div class="intro">
+    <div>
+      <h2 data-en="Explore the corpus" data-zh="語料庫探索">Explore the corpus</h2>
+      <div class="muted"
+           data-en="Search, filter, and compare the bilingual street-name records."
+           data-zh="搜尋、篩選及比較雙語街道名稱紀錄。">
+        Search, filter, and compare the bilingual street-name records.
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+
+    <div class="search">
+      <label for="q" data-en="Keyword search" data-zh="關鍵字搜尋">Keyword search</label>
+      <input id="q" placeholder="Search English or Chinese street names…">
+    </div>
+
+    <div>
+      <label for="cat" data-en="Category" data-zh="翻譯分類">Category</label>
+      <select id="cat">
+        <option value="" data-en="All categories" data-zh="所有分類">All categories</option>
+        <option value="C1">C1</option>
+        <option value="C2">C2</option>
+        <option value="C3">C3</option>
+        <option value="C4">C4</option>
+        <option value="C5">C5</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="checked"
+             data-en="Human-check status"
+             data-zh="人工核對狀況">Human-check status</label>
+      <select id="checked">
+        <option value="" data-en="All records" data-zh="所有紀錄">All records</option>
+        <option value="yes" data-en="Yes" data-zh="已核對">Yes</option>
+        <option value="no" data-en="No" data-zh="未核對">No</option>
+      </select>
+    </div>
+
+    <div style="align-self:end">
+      <button id="resetBtn"
+              data-en="Reset filters"
+              data-zh="重設篩選">Reset filters</button>
+    </div>
+
+  </div>
+
+  <div class="stats">
+
+    <div class="stat">
+      <strong id="totalStat">500</strong>
+      <span data-en="Records in current view"
+            data-zh="目前顯示的紀錄數">Records in current view</span>
+    </div>
+
+    <div class="stat">
+      <strong id="checkedStat">50</strong>
+      <span data-en="Human-checked records"
+            data-zh="已人工核對的紀錄數">Human-checked records</span>
+    </div>
+
+    <div class="stat">
+      <strong id="categoriesStat">5</strong>
+      <span data-en="Categories represented"
+            data-zh="涵蓋的分類數">Categories represented</span>
+    </div>
+
+  </div>
+
+  <article class="panel">
+
+    <h3 data-en="Corpus table" data-zh="語料庫資料表">Corpus table</h3>
+
+    <p class="caption"
+       data-en="The table displays the records matching the current search and filters. Click a column heading to sort."
+       data-zh="資料表會顯示符合目前搜尋及篩選條件的紀錄。按一下欄位標題即可排序。">
+      The table displays the records matching the current search and filters. Click a column heading to sort.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-sort="source_text"
+                data-en="English street name ↕"
+                data-zh="英文街道名稱 ↕">English street name ↕</th>
+
+            <th data-sort="target_text"
+                data-en="Chinese street name ↕"
+                data-zh="中文街道名稱 ↕">Chinese street name ↕</th>
+
+            <th data-sort="category"
+                data-en="Category ↕"
+                data-zh="分類 ↕">Category ↕</th>
+
+            <th data-sort="human_checked"
+                data-en="Human checked ↕"
+                data-zh="人工核對 ↕">Human checked ↕</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="table-foot">
+      <span id="tableCount"></span>
+
+      <div>
+        <button id="prev" data-en="Previous" data-zh="上一頁">Previous</button>
+        <button id="next" data-en="Next" data-zh="下一頁">Next</button>
+        <button id="export"
+                data-en="Export filtered CSV"
+                data-zh="匯出篩選後的 CSV">Export filtered CSV</button>
+      </div>
+    </div>
+
+  </article>
+
 </section>
+
+
+<!-- VISUALISATIONS PAGE -->
+
+<section id="visualisations" class="page">
+
+  <div class="intro">
+    <div>
+      <h2 data-en="Data Visualisations"
+          data-zh="數據視覺化">Data Visualisations</h2>
+
+      <div class="muted"
+           data-en="Explore patterns in the translation strategies and bilingual street-name records."
+           data-zh="透過圖表探索街道名稱翻譯策略及雙語紀錄中的模式。">
+        Explore patterns in the translation strategies and bilingual street-name records.
+      </div>
+    </div>
+  </div>
+
+  <div class="notice"
+       data-en="All visualisations use the same search and filter settings as the Explore page. Select a chart item to view the corresponding records."
+       data-zh="所有圖表均使用「語料庫探索」頁面的搜尋及篩選條件。選取圖表中的項目即可查看相關紀錄。">
+    All visualisations use the same search and filter settings as the Explore page. Select a chart item to view the corresponding records.
+  </div>
+
+  <div class="grid">
+
+    <article class="panel">
+
+      <h3 data-en="1. Bilingual Keyword Cloud"
+          data-zh="1. 雙語關鍵詞雲">1. Bilingual Keyword Cloud</h3>
+
+      <p class="caption"
+         data-en="Question: Which English words and Chinese characters occur most frequently in the selected records? Click a word or character to search the corpus."
+         data-zh="研究問題：在所選紀錄中，哪些英文詞語及中文字出現得最頻繁？按一下詞語或中文字即可搜尋語料庫。">
+        Question: Which English words and Chinese characters occur most frequently in the selected records? Click a word or character to search the corpus.
+      </p>
+
+      <div id="cloud" class="wordcloud"></div>
+
+    </article>
+
+
+    <article class="panel">
+
+      <h3 data-en="2. Translation Strategy Distribution"
+          data-zh="2. 翻譯策略分佈">2. Translation Strategy Distribution</h3>
+
+      <p class="caption"
+         data-en="Question: How frequently is each translation strategy used? The chart shows the number and percentage of records in each category. Click a category to filter the corpus."
+         data-zh="研究問題：各種翻譯策略的使用頻率如何？圖表顯示每個分類的紀錄數量及百分比。按一下分類即可篩選語料庫。">
+        Question: How frequently is each translation strategy used? The chart shows the number and percentage of records in each category. Click a category to filter the corpus.
+      </p>
+
+      <div id="distribution" class="viz"></div>
+
+    </article>
+
+
+    <article class="panel wide">
+
+      <h3 data-en="3. English–Chinese Name Length Comparison"
+          data-zh="3. 英文與中文街道名稱長度比較">
+        3. English–Chinese Name Length Comparison
+      </h3>
+
+      <p class="caption"
+         data-en="Question: How does the length of English street names compare with their Chinese translations? Each point represents one record. The horizontal axis shows the number of English words, while the vertical axis shows the number of Chinese characters. Point colours represent translation categories. Select a point to view its record."
+         data-zh="研究問題：英文街道名稱的長度與其中文譯名有何差異？每個點代表一項紀錄。橫軸表示英文詞語數量，縱軸表示中文字數量。不同顏色代表不同翻譯分類。選取一個點即可查看該紀錄。">
+        Question: How does the length of English street names compare with their Chinese translations? Each point represents one record. The horizontal axis shows the number of English words, while the vertical axis shows the number of Chinese characters. Point colours represent translation categories. Select a point to view its record.
+      </p>
+
+      <div id="lengthComparison" class="viz"></div>
+
+    </article>
+
+
+    <article class="panel wide">
+
+      <h3 data-en="4. Category × Human-check Heat Map"
+          data-zh="4. 翻譯分類與人工核對狀況熱圖">
+        4. Category × Human-check Heat Map
+      </h3>
+
+      <p class="caption"
+         data-en="Question: How are the translation categories distributed between human-checked and unchecked records? Select a cell to filter the corpus."
+         data-zh="研究問題：已人工核對及未經人工核對的紀錄，在各翻譯分類中的分佈如何？選取方格即可篩選語料庫。">
+        Question: How are the translation categories distributed between human-checked and unchecked records? Select a cell to filter the corpus.
+      </p>
+
+      <div id="heatmap" class="viz"></div>
+
+    </article>
+
+  </div>
+</section>
+
+
+<!-- CODEBOOK PAGE -->
+
 <section id="codebook" class="page pagecopy">
-<h2>Codebook</h2><p class="muted">The five categories used in this corpus. Category assignment concerns the proper-name element; generic street-type words (such as Road, Street, Lane and Path) are not by themselves treated as evidence of a mixed strategy.</p>
-<h3>C1 — Phonetic translation (音譯)</h3><p>Chinese translation based on the pronunciation of the original English name.</p>
-<h3>C2 — Semantic translation (意譯)</h3><p>Chinese translation that is not translated based on the pronunciation, but the meaning of the English name.</p>
-<h3>C3 — Mixed translation (混合翻譯)</h3><p>Chinese translation that applies both phonetic and semantic translation, like some street names that are combined with a street name and a district. For example, "Castle Peak Road- Chau Tau.</p>
-<h3>C4 — Conventionalised translation (慣用／歷史沿用譯名)</h3><p>Chinese translation that follows the original place or building names, or historical meaning.</p>
-<h3>C5 — Other/unclear (其他／無法確定)</h3><p>Chinese Translation that cannot be catogorised by C1-C4 </p>
+
+  <h2>Codebook</h2>
+
+  <p class="muted">
+    The five categories used in this corpus. Category assignment concerns the proper-name element; generic street-type words (such as Road, Street, Lane and Path) are not by themselves treated as evidence of a mixed strategy.
+  </p>
+
+  <h3>C1 — Phonetic translation (音譯)</h3>
+  <p>Chinese translation based on the pronunciation of the original English name.</p>
+
+  <h3>C2 — Semantic translation (意譯)</h3>
+  <p>Chinese translation that is not translated based on the pronunciation, but the meaning of the English name.</p>
+
+  <h3>C3 — Mixed translation (混合翻譯)</h3>
+  <p>Chinese translation that applies both phonetic and semantic translation, like some street names that are combined with a street name and a district. For example, "Castle Peak Road- Chau Tau.</p>
+
+  <h3>C4 — Conventionalised translation (慣用／歷史沿用譯名)</h3>
+  <p>Chinese translation that follows the original place or building names, or historical meaning.</p>
+
+  <h3>C5 — Other/unclear (其他／無法確定)</h3>
+  <p>Chinese Translation that cannot be catogorised by C1-C4 </p>
 
 </section>
+
+
+<!-- REPORT PAGE -->
+
 <section id="report" class="page pagecopy">
-<h2>Learning Report</h2>
 
-<h3>1. Origin</h3>
+  <h2>Learning Report</h2>
 
-<p>The street name translations in Hong Kong are surprisingly interesting. As we know, there are lots of street names translated based on 4 different translation approaches. Phonetic, semantic, mixed, and Historical or conventional. Sometimes we can see some interesting names, like the English name of "錦綉大道" is "Fareview Park Road". This is not translated based on phonetic or semantic rules, but follows the name of "錦銹花園". This interested me a lot: to see the translation strategies of Hong Kong street names, to see when the government chooses to translate their semantic meaning and when they choose to follow the historical meanings, and to investigate how translation strategies are used in real-world place names.</p>
+  <h3>1. Origin</h3>
 
-<h3>2. Background </h3>
-<p>Hong Kong has a bilingual street naming system in which street names are presented in English first, followed by Chinese. These names provide an interesting subject for translation studies as they do not always follow the same translation approach. Some Chinese names are based on the pronunciation of the English names, while some translate based on the meaning of English, also some tends to follow the established local place names or historical figures and meaning. Therefore, when do we choose to translate with different strategies is the main question in this study.</p>
+  <p>The street name translations in Hong Kong are surprisingly interesting. As we know, there are lots of street names translated based on 4 different translation approaches. Phonetic, semantic, mixed, and Historical or conventional. Sometimes we can see some interesting names, like the English name of "錦綉大道" is "Fareview Park Road". This is not translated based on phonetic or semantic rules, but follows the name of "錦銹花園". This interested me a lot: to see the translation strategies of Hong Kong street names, to see when the government chooses to translate their semantic meaning and when they choose to follow the historical meanings, and to investigate how translation strategies are used in real-world place names.</p>
 
-<h3>3. Gap </h3>
-<p>Lack of corpus based of how English-Chinese street name are translated.
-Although phonetic and semantic translation explain most of the cases in translation choices, the question is unsolved, when do we translate it using phonetic or semantic. There are even some cases that are translated based on local or historical names. These cases make it difficult to classify street-name translations using only phonetic or semantic, and the hidden reason for choosing different strategies is yet to be found.
-Therefore, this study uses a corpus of 500 Hong Kong street names to classify the translation strategies and examine the patterns found in the English and Chinese versions; it also considers conventionalised translation as a separate approach.
-</p>
+  <h3>2. Background </h3>
 
-<h3>4. Questions </h3>
-<p>1.	What translation strategies are used in Hong Kong street name translations?
-2.	Which translation strategies occur most frequently?
-3.	What are the patterns of translating street names?</p>
+  <p>Hong Kong has a bilingual street naming system in which street names are presented in English first, followed by Chinese. These names provide an interesting subject for translation studies as they do not always follow the same translation approach. Some Chinese names are based on the pronunciation of the English names, while some translate based on the meaning of English, also some tends to follow the established local place names or historical figures and meaning. Therefore, when do we choose to translate with different strategies is the main question in this study.</p>
 
-<h3>5. Method </h3>
-<p>The corpus is derived from the Ranavon dataset. A collection of translated Hong Kong street names from: https://renavon.com/data/govhk/hk_streets.
-This dataset contains 4584 rows, divided into seven columns: “district", “name_english”, "name_chinese”, “street_type”, “source_url”, “update_at”, “id”. To match the use of this project, I have kept only the English name, Chinese name and source. And I have added two columns, “category” and “human_checked”. This study focuses on four main categories , including C1 (Phonetic translation), C2(Semantic translation), C3(Mixed translation) and C4(Conventionalised translation), and one extra C5 (unknown) for outliners. Phonetic translation represents the pronunciation of the original name, translating directly like “Austin Road” as “柯士甸路”. Semantic translation conveys the meaning of the original name, like “Clinic Road” as “保健路” instead of “健力路”. Mixed translation combines both phonetic and semantic translation, such as “Shum Wan Pier Drive” as “深灣碼頭徑” instead of translating with phonetic or semantic, but both. Conventionalised translation follows established local or historical names, for example “Stewart Road” is the translated name of Dr. Frederick Stewart. 
-By using TAKE(SORTBY(A2:F4584, RANDARRAY(ROWS(A2:F4584))), 500), I get 500 random entries from the original dataset, and asked AI to follow my codebook to categorise the 500 records. Then I apply the same equation again, TAKE(SORTBY(A2:A501, RANDARRAY(ROWS(A2:A501))), 50) to retrieve 50 random records from the new 500 entries. 
-<img
-  src="method-screenshot.png"
-  alt="Screenshot of how to randomly selected 500 and 50 entries, and how human check is done"
-  style="width:100%; max-width:750px; height:auto; display:block; margin:20px auto;"
->
-The 50 entries drawn are checked by me, and I found 6 errors. Take “FAIRVIEW PARK SECTION C, 9th STREET) as an example. Originally, ChatGPT said it is C2; however, “錦銹花園路” is named because of “錦銹花園”, instead of taking the semantic meaning, so it should be C4.  
-</p>
+  <h3>3. Gap </h3>
 
-<h3>6. Analysis</h3>
-<p>在這裡寫你的 References...</p>
+  <p>Lack of corpus based of how English-Chinese street name are translated.
+  Although phonetic and semantic translation explain most of the cases in translation choices, the question is unsolved, when do we translate it using phonetic or semantic. There are even some cases that are translated based on local or historical names. These cases make it difficult to classify street-name translations using only phonetic or semantic, and the hidden reason for choosing different strategies is yet to be found.
+  Therefore, this study uses a corpus of 500 Hong Kong street names to classify the translation strategies and examine the patterns found in the English and Chinese versions; it also considers conventionalised translation as a separate approach.
+  </p>
 
-<h3>7. Conclusion</h3>
-<p> ...</p>
+  <h3>4. Questions </h3>
 
+  <p>1. What translation strategies are used in Hong Kong street name translations?
+  2. Which translation strategies occur most frequently?
+  3. What are the patterns of translating street names?</p>
 
-<h3>7. Reflection</h3>
-<p>...</p>
+  <h3>5. Method </h3>
+
+  <p>The corpus is derived from the Ranavon dataset. A collection of translated Hong Kong street names from: https://renavon.com/data/govhk/hk_streets.
+  This dataset contains 4584 rows, divided into seven columns: “district", “name_english”, "name_chinese”, “street_type”, “source_url”, “update_at”, “id”. To match the use of this project, I have kept only the English name, Chinese name and source. And I have added two columns, “category” and “human_checked”. This study focuses on four main categories , including C1 (Phonetic translation), C2(Semantic translation), C3(Mixed translation) and C4(Conventionalised translation), and one extra C5 (unknown) for outliners. Phonetic translation represents the pronunciation of the original name, translating directly like “Austin Road” as “柯士甸路”. Semantic translation conveys the meaning of the original name, like “Clinic Road” as “保健路” instead of “健力路”. Mixed translation combines both phonetic and semantic translation, such as “Shum Wan Pier Drive” as “深灣碼頭徑” instead of translating with phonetic or semantic, but both. Conventionalised translation follows established local or historical names, for example “Stewart Road” is the translated name of Dr. Frederick Stewart.
+  By using TAKE(SORTBY(A2:F4584, RANDARRAY(ROWS(A2:F4584))), 500), I get 500 random entries from the original dataset, and asked AI to follow my codebook to categorise the 500 records. Then I apply the same equation again, TAKE(SORTBY(A2:A501, RANDARRAY(ROWS(A2:A501))), 50) to retrieve 50 random records from the new 500 entries.
+  <img
+    src="method-screenshot.png"
+    alt="Screenshot of how to randomly selected 500 and 50 entries, and how human check is done"
+    style="width:100%; max-width:750px; height:auto; display:block; margin:20px auto;"
+  >
+  The 50 entries drawn are checked by me, and I found 6 errors. Take “FAIRVIEW PARK SECTION C, 9th STREET) as an example. Originally, ChatGPT said it is C2; however, “錦銹花園路” is named because of “錦銹花園”, instead of taking the semantic meaning, so it should be C4.
+  </p>
+
+  <h3>6. Analysis</h3>
+
+  <p>The Translation Strategy Distribution chart shows that phonetic translation is the most frequently used strategy in the collected corpus of 500 Hong Kong street names. C1 (Phonetic translation) accounts for 417 records (83.4%), making it the dominant category. C2 (Semantic translation) contains 66 records (13.2%), while C3 (Mixed translation) accounts for 10 records (2%). C4 (Conventionalised translation) has 6 records (1.2%), and C5 (Other / unclear) contains only 1 record (0.2%).</p>
+
+  <p>These results indicate that phonetic translation plays a particularly important role in the English–Chinese translation of Hong Kong street names in this corpus. Semantic translation is also present, but its frequency is considerably lower. Mixed and conventionalised translations appear much less frequently. This suggests that although different translation strategies can be identified, the distribution is heavily concentrated in phonetic translation.</p>
+
+  <p>The Bilingual Keyword Cloud provides an overview of the English words and Chinese characters that occur frequently in the collected street names. It helps users explore recurring name elements and compare the vocabulary used in the two languages. However, word frequency alone cannot explain why a particular translation strategy was selected. Therefore, the keyword cloud is used as an exploratory tool rather than direct evidence of translation strategy.</p>
+
+  <p>The English–Chinese Name Length Comparison chart examines the relationship between the number of English words and the number of Chinese characters in each street-name pair. Each point represents one record, and the colours distinguish the five translation categories. This visualisation allows users to explore whether street names in different categories show different patterns in length. Nevertheless, name length by itself cannot determine the translation strategy, and the chart should be interpreted as a descriptive comparison rather than evidence of the reason behind a translation choice.</p>
+
+  <p>The Category × Human-check Heat Map shows the distribution of records that have and have not been checked manually. Among the 500 records, 50 (10%) have been marked as human-checked, while the remaining 450 (90%) have not. C1 has 39 human-checked records, C2 has 4, C3 has 3, C4 has 4, and C5 has none. This indicates that most records in the current corpus have not yet been manually checked. The results should therefore be interpreted with this limitation in mind.</p>
+
+  <h3>7. Conclusion</h3>
+  <p> ...</p>
+
+  <h3>7. Reflection</h3>
+  <p>...</p>
 
 </section>
+
+
+<!-- AI DECLARATION PAGE -->
 
 <section id="ai-declaration" class="page pagecopy">
+
   <h2>AI Use Declaration</h2>
 
   <h3>1. Which AI tools you used, and the underlying LLM (model name and version, if you know it)</h3>
@@ -127,56 +680,758 @@ The 50 entries drawn are checked by me, and I found 6 errors. Take “FAIRVIEW P
 
   <h3>5. One thing AI got wrong, and how you noticed</h3>
   <p>[Describe one AI error and explain how you identified it.]</p>
+
 </section>
 
 </main>
-<footer>Static corpus explorer · Data is loaded locally from <code>data.json</code>. Category and human-check counts are calculated from the corpus file.</footer>
+
+<footer
+  data-en="Static corpus explorer · Data is loaded locally from data.json. Category and human-check counts are calculated from the corpus file."
+  data-zh="靜態語料庫探索網站 · 資料由 data.json 載入。分類及人工核對數量均根據語料庫檔案計算。">
+  Static corpus explorer · Data is loaded locally from data.json. Category and human-check counts are calculated from the corpus file.
+</footer>
+
+
 <script>
-let DATA=[], filtered=[], page=0, pageSize=25, sortKey="source_text", sortAsc=true, lang="en";
-const $=id=>document.getElementById(id);
-const generic=new Set(["ROAD","STREET","LANE","PATH","DRIVE","AVENUE","CRESCENT","TERRACE","CLOSE","PLACE","SQUARE","GARDEN","COURT","HIGHWAY","CIRCUIT","PROMENADE","PIER","BRIDGE","EAST","WEST","NORTH","SOUTH"]);
-const translations={en:{explore:"Explore",codebook:"Codebook",report:"Report writing",title:"Hong Kong Street Names",sub:"An English–Traditional Chinese corpus for exploring translation strategies in Hong Kong street names.",desc:"Search, filter, and compare the bilingual street-name records.",search:"Keyword search",cat:"Category",checked:"Human checked",reset:"Reset filters",total:"Records in current view",checkedStat:"Human-checked records",categories:"Categories represented"},zh:{explore:"資料探索",codebook:"分類手冊",report:"報告撰寫",title:"香港街道名稱",sub:"用於探討香港街道名稱翻譯策略的英語—繁體中文語料庫。",desc:"搜尋、篩選及比較雙語街道名稱紀錄。",search:"關鍵字搜尋",cat:"分類",checked:"人工核對",reset:"重設篩選",total:"目前顯示紀錄",checkedStat:"已人工核對紀錄",categories:"涵蓋分類數"}};
-async function init(){try{let r=await fetch("data.json");DATA=await r.json()}catch(e){$("tbody").innerHTML='<tr><td colspan="4">Could not load data.json. Run this site through GitHub Pages or a local static web server.</td></tr>';return}
-$("q").value=new URLSearchParams(location.search).get("q")||"";
-$("cat").value=new URLSearchParams(location.search).get("category")||"";
-$("checked").value=new URLSearchParams(location.search).get("human_checked")||"";
-document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>showPage(a.dataset.page)));
-document.querySelectorAll("[data-page]").forEach(a=>a.addEventListener("click",()=>showPage(a.dataset.page)));
-["q","cat","checked"].forEach(id=>$(id).addEventListener(id==="q"?"input":"change",()=>{page=0;syncURL();render()}));
-$("resetBtn").onclick=()=>{$("q").value="";$("cat").value="";$("checked").value="";page=0;syncURL();render()};
-$("topN").oninput=renderNetwork;$("minWeight").oninput=()=>{$("minWeightVal").textContent=$("minWeight").value;renderNetwork()};
-document.querySelectorAll("th[data-sort]").forEach(th=>th.onclick=()=>{let k=th.dataset.sort;if(sortKey===k)sortAsc=!sortAsc;else{sortKey=k;sortAsc=true}renderTable()});
-$("prev").onclick=()=>{page=Math.max(0,page-1);renderTable()};$("next").onclick=()=>{page=Math.min(Math.ceil(filtered.length/pageSize)-1,page+1);renderTable()};
-$("export").onclick=exportCSV;$("langBtn").onclick=()=>{lang=lang==="en"?"zh":"en";applyLang()};
-render()}
-function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("active",a.dataset.page===id));if(id==="explore")render()}
-function syncURL(){let u=new URL(location.href);["q","category","human_checked"].forEach(k=>u.searchParams.delete(k));if($("q").value.trim())u.searchParams.set("q",$("q").value.trim());if($("cat").value)u.searchParams.set("category",$("cat").value);if($("checked").value)u.searchParams.set("human_checked",$("checked").value);history.replaceState(null,"",u)}
-function applyLang(){
-  document.querySelectorAll("[data-en][data-zh]").forEach(el=>{
-    el.textContent = el.dataset[lang];
+let DATA = [];
+let filtered = [];
+let page = 0;
+let pageSize = 25;
+let sortKey = "source_text";
+let sortAsc = true;
+let lang = "en";
+
+const $ = id => document.getElementById(id);
+
+const generic = new Set([
+  "ROAD","STREET","LANE","PATH","DRIVE","AVENUE",
+  "CRESCENT","TERRACE","CLOSE","PLACE","SQUARE",
+  "GARDEN","COURT","HIGHWAY","CIRCUIT","PROMENADE",
+  "PIER","BRIDGE","EAST","WEST","NORTH","SOUTH"
+]);
+
+const translations = {
+  en: {
+    yes:"Yes",
+    no:"No",
+    noTerms:"No terms in this filtered view.",
+    noRecords:"No matching records.",
+    showing:"Showing",
+    of:"of",
+    page:"Page",
+    englishWords:"Number of English words",
+    chineseCharacters:"Number of Chinese characters",
+    distribution:"Number of records",
+    occurrences:"occurrences"
+  },
+  zh: {
+    yes:"已核對",
+    no:"未核對",
+    noTerms:"目前篩選結果中沒有詞語。",
+    noRecords:"沒有符合條件的紀錄。",
+    showing:"顯示",
+    of:"共",
+    page:"頁數",
+    englishWords:"英文詞語數量",
+    chineseCharacters:"中文字數量",
+    distribution:"紀錄數量",
+    occurrences:"次出現"
+  }
+};
+
+
+async function init() {
+  try {
+    const response = await fetch("data.json");
+
+    if (!response.ok) {
+      throw new Error("Could not load data.json");
+    }
+
+    DATA = await response.json();
+
+    if (!Array.isArray(DATA)) {
+      throw new Error("data.json must contain an array");
+    }
+
+  } catch (e) {
+    $("tbody").innerHTML =
+      '<tr><td colspan="4">Could not load data.json. Check that data.json is in the same folder as index.html.</td></tr>';
+    return;
+  }
+
+  const params = new URLSearchParams(location.search);
+
+  $("q").value = params.get("q") || "";
+  $("cat").value = params.get("category") || "";
+  $("checked").value = params.get("human_checked") || "";
+
+  document.querySelectorAll("nav a[data-page]").forEach(a => {
+    a.addEventListener("click", () => showPage(a.dataset.page));
   });
 
-  $("langBtn").textContent = lang==="en" ? "繁體中文" : "English";
+  ["q","cat","checked"].forEach(id => {
+    $(id).addEventListener(
+      id === "q" ? "input" : "change",
+      () => {
+        page = 0;
+        syncURL();
+        render();
+      }
+    );
+  });
+
+  $("resetBtn").onclick = () => {
+    $("q").value = "";
+    $("cat").value = "";
+    $("checked").value = "";
+    page = 0;
+    syncURL();
+    render();
+  };
+
+  document.querySelectorAll("th[data-sort]").forEach(th => {
+    th.onclick = () => {
+      const key = th.dataset.sort;
+
+      if (sortKey === key) {
+        sortAsc = !sortAsc;
+      } else {
+        sortKey = key;
+        sortAsc = true;
+      }
+
+      renderTable();
+    };
+  });
+
+  $("prev").onclick = () => {
+    page = Math.max(0, page - 1);
+    renderTable();
+  };
+
+  $("next").onclick = () => {
+    page = Math.min(
+      Math.ceil(filtered.length / pageSize) - 1,
+      page + 1
+    );
+    renderTable();
+  };
+
+  $("export").onclick = exportCSV;
+
+  $("langBtn").onclick = () => {
+    lang = lang === "en" ? "zh" : "en";
+    applyLang();
+  };
+
+  const initialPage = location.hash.replace("#","");
+
+  if (document.getElementById(initialPage)?.classList.contains("page")) {
+    showPage(initialPage);
+  } else {
+    showPage("explore");
+  }
 
   render();
 }
-function getFiltered(){let q=$("q").value.trim().toLocaleLowerCase(),c=$("cat").value,h=$("checked").value;return DATA.filter(d=>(!q||(d.source_text+" "+d.target_text).toLocaleLowerCase().includes(q))&&(!c||d.category===c)&&(!h||d.human_checked.toLowerCase()===h))}
-function render(){filtered=getFiltered();$("totalStat").textContent=filtered.length;$("checkedStat").textContent=filtered.filter(d=>d.human_checked.toLowerCase()==="yes").length;$("categoriesStat").textContent=new Set(filtered.map(d=>d.category)).size;renderNetwork();renderCloud();renderHeatmap();renderTable()}
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function selectTerm(term){$("q").value=term;page=0;syncURL();showPage("explore");render()}
-function tokenizeEnglish(s){return (s.toUpperCase().match(/[A-Z]+/g)||[]).filter(w=>w.length>1&&!generic.has(w))}
-function tokenizeChinese(s){return Array.from(s).filter(ch=>/[\u3400-\u9fff]/.test(ch))}
-function renderNetwork(){let n=+$("topN").value,min=+$("minWeight").value;let en=new Map(),zh=new Map(),links=new Map();filtered.forEach(d=>{let a=[...new Set(tokenizeEnglish(d.source_text))],b=[...new Set(tokenizeChinese(d.target_text))];a.forEach(x=>en.set(x,(en.get(x)||0)+1));b.forEach(x=>zh.set(x,(zh.get(x)||0)+1));a.forEach(x=>b.forEach(y=>{let k=x+"|"+y;links.set(k,(links.get(k)||0)+1)}))});
-let topE=[...en].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,n), allowed=new Set(topE.map(x=>x[0]));let topZcount=new Map();links.forEach((v,k)=>{let [x,y]=k.split("|");if(allowed.has(x)&&v>=min)topZcount.set(y,(topZcount.get(y)||0)+v)});let topZ=[...topZcount].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,Math.max(8,n));let width=650,height=Math.max(260,Math.max(topE.length,topZ.length)*30+35),leftX=145,rightX=500;let eY=topE.map((x,i)=>35+i*(height-60)/Math.max(1,topE.length-1)),zY=topZ.map((x,i)=>35+i*(height-60)/Math.max(1,topZ.length-1));let zidx=new Map(topZ.map((x,i)=>[x[0],i]));let out=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Bilingual term network">`;
-links.forEach((v,k)=>{let [x,y]=k.split("|");if(allowed.has(x)&&zidx.has(y)&&v>=min){let i=topE.findIndex(t=>t[0]===x),j=zidx.get(y);out+=`<path d="M ${leftX+5} ${eY[i]} C 280 ${eY[i]}, 360 ${zY[j]}, ${rightX-38} ${zY[j]}" fill="none" stroke="#9bb2c2" stroke-opacity="${Math.min(.8,.22+v*.13)}" stroke-width="${Math.min(5,1+v*.7)}"><title>${esc(x)} ↔ ${esc(y)} (${v})</title></path>`}});
-topE.forEach(([x,v],i)=>{out+=`<g class="clickable" data-term="${esc(x)}"><circle cx="${leftX}" cy="${eY[i]}" r="5" fill="#315b78"/><text x="${leftX-12}" y="${eY[i]+4}" text-anchor="end" font-size="12" fill="#18212f">${esc(x)} (${v})</text></g>`});
-topZ.forEach(([x,v],i)=>{out+=`<g class="clickable" data-term="${esc(x)}"><circle cx="${rightX-38}" cy="${zY[i]}" r="5" fill="#bd8050"/><text x="${rightX-24}" y="${zY[i]+4}" font-size="14" fill="#18212f">${esc(x)} (${v})</text></g>`});
-out+=`<text x="145" y="18" text-anchor="middle" font-size="11" fill="#657184">English terms</text><text x="462" y="18" text-anchor="middle" font-size="11" fill="#657184">Chinese characters</text></svg>`;$("network").innerHTML=out;$("network").querySelectorAll("[data-term]").forEach(g=>g.onclick=()=>selectTerm(g.dataset.term))}
-function renderCloud(){let freq=new Map();filtered.forEach(d=>{[...new Set(tokenizeEnglish(d.source_text))].forEach(w=>freq.set(w,(freq.get(w)||0)+1));[...new Set(tokenizeChinese(d.target_text))].forEach(w=>freq.set(w,(freq.get(w)||0)+1))});let items=[...freq].sort((a,b)=>b[1]-a[1]).slice(0,45);if(!items.length){$("cloud").textContent="No terms in this filtered view.";return}let max=items[0][1],min=Math.min(...items.map(x=>x[1]));$("cloud").innerHTML=items.map(([w,v])=>`<button title="${v} occurrences" style="font-size:${13+20*(v-min)/Math.max(1,max-min)}px" data-term="${esc(w)}">${esc(w)}</button>`).join("");$("cloud").querySelectorAll("button").forEach(b=>b.onclick=()=>selectTerm(b.dataset.term))}
-function renderHeatmap(){let cats=["C1","C2","C3","C4","C5"],checks=["yes","no"],vals=cats.map(c=>checks.map(h=>filtered.filter(d=>d.category===c&&d.human_checked.toLowerCase()===h).length)),max=Math.max(1,...vals.flat()),w=620,cellW=180,cellH=48;let s=`<svg viewBox="0 0 ${w} 330"><text x="160" y="22" font-size="12" fill="#657184">Human checked: Yes</text><text x="370" y="22" font-size="12" fill="#657184">Human checked: No</text>`;cats.forEach((c,i)=>{s+=`<text x="35" y="${70+i*cellH}" font-size="13" fill="#18212f">${c}</text>`;checks.forEach((h,j)=>{let v=vals[i][j],x=90+j*210,y=42+i*cellH,opacity=.12+.78*v/max;s+=`<g class="clickable" data-cat="${c}" data-check="${h}"><rect x="${x}" y="${y}" width="${cellW}" height="35" rx="5" fill="#477d9c" fill-opacity="${opacity}"/><text x="${x+cellW/2}" y="${y+23}" text-anchor="middle" font-size="14" fill="${opacity>.58?"white":"#18212f"}">${v}</text></g>`})});s+="</svg>";$("heatmap").innerHTML=s;$("heatmap").querySelectorAll("[data-cat]").forEach(g=>g.onclick=()=>{$("cat").value=g.dataset.cat;$("checked").value=g.dataset.check;page=0;syncURL();render()})}
-function renderTable(){let arr=[...filtered].sort((a,b)=>String(a[sortKey]).localeCompare(String(b[sortKey]),undefined,{numeric:true})*(sortAsc?1:-1));let pages=Math.max(1,Math.ceil(arr.length/pageSize));page=Math.min(page,pages-1);let slice=arr.slice(page*pageSize,(page+1)*pageSize);$("tbody").innerHTML=slice.map(d=>`<tr><td>${esc(d.source_text)}</td><td>${esc(d.target_text)}</td><td><span class="pill">${esc(d.category)}</span></td><td>${esc(d.human_checked)}</td></tr>`).join("")||'<tr><td colspan="4">No matching records.</td></tr>';$("tableCount").textContent=`Showing ${arr.length? page*pageSize+1:0}–${Math.min((page+1)*pageSize,arr.length)} of ${arr.length} records · Page ${page+1}/${pages}`;$("prev").disabled=page===0;$("next").disabled=page>=pages-1}
-function exportCSV(){let rows=[["source_text","target_text","source","category","human_checked"],...filtered.map(d=>[d.source_text,d.target_text,d.source,d.category,d.human_checked])];let csv=rows.map(r=>r.map(x=>'"'+String(x??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");download("hk_street_names_filtered.csv","\ufeff"+csv,"text/csv;charset=utf-8")}
-function download(name,content,type){let a=document.createElement("a"),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
-function setupReport(){document.querySelectorAll("[data-report]").forEach(el=>{let k="hkstreet_report_"+el.dataset.report;el.value=localStorage.getItem(k)||"";el.addEventListener("input",()=>localStorage.setItem(k,el.value))});$("saveReport").onclick=()=>{$("saveStatus").textContent="Saved in this browser.";document.querySelectorAll("[data-report]").forEach(el=>localStorage.setItem("hkstreet_report_"+el.dataset.report,el.value))};$("exportReport").onclick=()=>{let names={title:"# ",introduction:"## 1. Introduction",methodology:"## 2. Data and methodology",analysis:"## 3. Analysis",discussion:"## 4. Discussion",conclusion:"## 5. Conclusion",references:"## References",ai:"## AI Use Declaration"};let md=Array.from(document.querySelectorAll("[data-report]")).map(el=>names[el.dataset.report]+"\n\n"+el.value).join("\n\n");download("street_names_report_draft.md",md,"text/markdown")};$("clearReport").onclick=()=>{if(confirm("Clear all report fields saved in this browser?"))document.querySelectorAll("[data-report]").forEach(el=>{el.value="";localStorage.removeItem("hkstreet_report_"+el.dataset.report)})}}
+
+
+function showPage(id) {
+  document.querySelectorAll(".page").forEach(p => {
+    p.classList.toggle("active", p.id === id);
+  });
+
+  document.querySelectorAll("nav a").forEach(a => {
+    a.classList.toggle("active", a.dataset.page === id);
+  });
+
+  render();
+}
+
+
+function syncURL() {
+  const url = new URL(location.href);
+
+  ["q","category","human_checked"].forEach(k => {
+    url.searchParams.delete(k);
+  });
+
+  if ($("q").value.trim()) {
+    url.searchParams.set("q", $("q").value.trim());
+  }
+
+  if ($("cat").value) {
+    url.searchParams.set("category", $("cat").value);
+  }
+
+  if ($("checked").value) {
+    url.searchParams.set("human_checked", $("checked").value);
+  }
+
+  history.replaceState(null, "", url);
+}
+
+
+function applyLang() {
+  document.querySelectorAll("[data-en][data-zh]").forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
+
+  $("langBtn").textContent = lang === "en" ? "繁體中文" : "English";
+
+  $("q").placeholder = lang === "en"
+    ? "Search English or Chinese street names…"
+    : "搜尋英文或中文街道名稱……";
+
+  render();
+}
+
+
+function getFiltered() {
+  const q = $("q").value.trim().toLocaleLowerCase();
+  const category = $("cat").value;
+  const checked = $("checked").value;
+
+  return DATA.filter(d => {
+    const source = String(d.source_text || "").toLocaleLowerCase();
+    const target = String(d.target_text || "").toLocaleLowerCase();
+    const humanChecked = String(d.human_checked || "").toLowerCase();
+
+    return (
+      (!q || (source + " " + target).includes(q)) &&
+      (!category || d.category === category) &&
+      (!checked || humanChecked === checked)
+    );
+  });
+}
+
+
+function render() {
+  filtered = getFiltered();
+
+  $("totalStat").textContent = filtered.length;
+
+  $("checkedStat").textContent = filtered.filter(
+    d => String(d.human_checked || "").toLowerCase() === "yes"
+  ).length;
+
+  $("categoriesStat").textContent = new Set(
+    filtered.map(d => d.category)
+  ).size;
+
+  renderCloud();
+  renderStrategyDistribution();
+  renderNameLengthComparison();
+  renderHeatmap();
+  renderTable();
+}
+
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  }[c]));
+}
+
+
+function selectTerm(term) {
+  $("q").value = term;
+  page = 0;
+  syncURL();
+  showPage("explore");
+}
+
+
+function tokenizeEnglish(s) {
+  return (String(s || "").toUpperCase().match(/[A-Z]+/g) || [])
+    .filter(w => w.length > 1 && !generic.has(w));
+}
+
+
+function tokenizeChinese(s) {
+  return Array.from(String(s || ""))
+    .filter(ch => /[\u3400-\u9fff]/.test(ch));
+}
+
+
+/* 1. BILINGUAL KEYWORD CLOUD */
+
+function renderCloud() {
+  const freq = new Map();
+
+  filtered.forEach(d => {
+    [...new Set(tokenizeEnglish(d.source_text))].forEach(w => {
+      freq.set(w, (freq.get(w) || 0) + 1);
+    });
+
+    [...new Set(tokenizeChinese(d.target_text))].forEach(w => {
+      freq.set(w, (freq.get(w) || 0) + 1);
+    });
+  });
+
+  const items = [...freq]
+    .sort((a,b) => b[1] - a[1])
+    .slice(0,45);
+
+  if (!items.length) {
+    $("cloud").textContent = translations[lang].noTerms;
+    return;
+  }
+
+  const max = items[0][1];
+  const min = Math.min(...items.map(x => x[1]));
+
+  $("cloud").innerHTML = items.map(([word,count]) => `
+    <button
+      title="${count} ${translations[lang].occurrences}"
+      style="font-size:${13 + 20 * (count-min) / Math.max(1,max-min)}px"
+      data-term="${esc(word)}">
+      ${esc(word)}
+    </button>
+  `).join("");
+
+  $("cloud").querySelectorAll("button").forEach(button => {
+    button.onclick = () => selectTerm(button.dataset.term);
+  });
+}
+
+
+/* 2. TRANSLATION STRATEGY DISTRIBUTION */
+
+function renderStrategyDistribution() {
+  const categories = ["C1","C2","C3","C4","C5"];
+
+  const names = {
+    C1: lang === "en" ? "Phonetic" : "音譯",
+    C2: lang === "en" ? "Semantic" : "意譯",
+    C3: lang === "en" ? "Mixed" : "混合翻譯",
+    C4: lang === "en" ? "Conventionalised" : "慣用／歷史沿用譯名",
+    C5: lang === "en" ? "Other / unclear" : "其他／無法確定"
+  };
+
+  const counts = categories.map(c =>
+    filtered.filter(d => d.category === c).length
+  );
+
+  const max = Math.max(1, ...counts);
+  const total = filtered.length;
+
+  const width = 700;
+  const height = 300;
+  const left = 170;
+  const chartWidth = 390;
+  const barHeight = 27;
+  const gap = 24;
+
+  let svg = `
+    <svg viewBox="0 0 ${width} ${height}"
+      role="img"
+      aria-label="Translation strategy distribution">
+  `;
+
+  categories.forEach((category,i) => {
+    const y = 35 + i * (barHeight + gap);
+    const count = counts[i];
+    const percentage = total ? count / total * 100 : 0;
+    const barWidth = count / max * chartWidth;
+
+    svg += `
+      <g class="clickable" data-category="${category}">
+
+        <text x="${left-12}" y="${y+19}"
+          text-anchor="end"
+          font-size="13"
+          fill="#18212f">
+          ${category} — ${esc(names[category])}
+        </text>
+
+        <rect x="${left}" y="${y}"
+          width="${chartWidth}" height="${barHeight}"
+          rx="4" fill="#eaf1f5"/>
+
+        <rect x="${left}" y="${y}"
+          width="${barWidth}" height="${barHeight}"
+          rx="4" fill="#477d9c"/>
+
+        <text x="${left+chartWidth+12}" y="${y+18}"
+          font-size="12" fill="#18212f">
+          ${count} (${percentage.toFixed(1)}%)
+        </text>
+
+      </g>
+    `;
+  });
+
+  svg += `
+    <text x="${left}" y="285"
+      font-size="11" fill="#657184">
+      ${esc(translations[lang].distribution)}
+    </text>
+  </svg>`;
+
+  $("distribution").innerHTML = svg;
+
+  $("distribution").querySelectorAll("[data-category]").forEach(g => {
+    g.onclick = () => {
+      $("cat").value = g.dataset.category;
+      page = 0;
+      syncURL();
+      showPage("explore");
+    };
+  });
+}
+
+
+/* 3. ENGLISH–CHINESE NAME LENGTH COMPARISON */
+
+function renderNameLengthComparison() {
+  const width = 700;
+  const height = 410;
+
+  const left = 65;
+  const right = 30;
+  const top = 25;
+  const bottom = 65;
+
+  const plotWidth = width - left - right;
+  const plotHeight = height - top - bottom;
+
+  const points = filtered.map(d => ({
+    record:d,
+    x:(String(d.source_text || "").match(/[A-Za-z]+/g) || []).length,
+    y:tokenizeChinese(d.target_text).length
+  }));
+
+  if (!points.length) {
+    $("lengthComparison").textContent = translations[lang].noRecords;
+    return;
+  }
+
+  const maxX = Math.max(1, ...points.map(p => p.x));
+  const maxY = Math.max(1, ...points.map(p => p.y));
+
+  const xMax = Math.ceil(maxX / 2) * 2 || 2;
+  const yMax = Math.ceil(maxY / 2) * 2 || 2;
+
+  const xPos = x => left + (x / xMax) * plotWidth;
+  const yPos = y => top + plotHeight - (y / yMax) * plotHeight;
+
+  const colours = {
+    C1:"#477d9c",
+    C2:"#bd8050",
+    C3:"#7c6aa6",
+    C4:"#5b8b68",
+    C5:"#8a8f98"
+  };
+
+  let svg = `
+    <svg viewBox="0 0 ${width} ${height}"
+      role="img"
+      aria-label="English Chinese name length comparison">
+
+      <line x1="${left}" y1="${top+plotHeight}"
+        x2="${width-right}" y2="${top+plotHeight}"
+        stroke="#657184"/>
+
+      <line x1="${left}" y1="${top}"
+        x2="${left}" y2="${top+plotHeight}"
+        stroke="#657184"/>
+  `;
+
+  for (let i=0; i<=4; i++) {
+    const xValue = xMax * i / 4;
+    const yValue = yMax * i / 4;
+
+    const x = xPos(xValue);
+    const y = yPos(yValue);
+
+    svg += `
+      <line x1="${x}" y1="${top}"
+        x2="${x}" y2="${top+plotHeight}"
+        stroke="#e5e9ed"/>
+
+      <text x="${x}" y="${top+plotHeight+20}"
+        text-anchor="middle"
+        font-size="11" fill="#657184">
+        ${Number(xValue.toFixed(1))}
+      </text>
+
+      <line x1="${left}" y1="${y}"
+        x2="${width-right}" y2="${y}"
+        stroke="#e5e9ed"/>
+
+      <text x="${left-10}" y="${y+4}"
+        text-anchor="end"
+        font-size="11" fill="#657184">
+        ${Number(yValue.toFixed(1))}
+      </text>
+    `;
+  }
+
+  points.forEach(p => {
+    const x = xPos(p.x);
+    const y = yPos(p.y);
+    const colour = colours[p.record.category] || "#8a8f98";
+
+    svg += `
+      <circle class="clickable"
+        data-source="${esc(p.record.source_text)}"
+        data-category="${esc(p.record.category)}"
+        cx="${x}" cy="${y}" r="4"
+        fill="${colour}" fill-opacity="0.72"
+        stroke="#ffffff" stroke-width="0.7">
+
+        <title>${esc(p.record.source_text)} → ${esc(p.record.target_text)}
+        | ${p.record.category}
+        | ${p.x} ${lang === "en" ? "English words" : "個英文詞語"}
+        | ${p.y} ${lang === "en" ? "Chinese characters" : "個中文字"}</title>
+
+      </circle>
+    `;
+  });
+
+  svg += `
+    <text x="${left+plotWidth/2}" y="${height-12}"
+      text-anchor="middle"
+      font-size="12" fill="#18212f">
+      ${esc(translations[lang].englishWords)}
+    </text>
+
+    <text transform="translate(16 ${top+plotHeight/2}) rotate(-90)"
+      text-anchor="middle"
+      font-size="12" fill="#18212f">
+      ${esc(translations[lang].chineseCharacters)}
+    </text>
+  `;
+
+  Object.entries(colours).forEach(([category,colour],i) => {
+    const x = 85 + i * 105;
+
+    svg += `
+      <circle cx="${x}" cy="15" r="5" fill="${colour}"/>
+      <text x="${x+10}" y="19"
+        font-size="11" fill="#18212f">${category}</text>
+    `;
+  });
+
+  svg += "</svg>";
+
+  $("lengthComparison").innerHTML = svg;
+
+  $("lengthComparison").querySelectorAll("[data-source]").forEach(point => {
+    point.onclick = () => {
+      $("q").value = point.dataset.source;
+      $("cat").value = point.dataset.category;
+      $("checked").value = "";
+      page = 0;
+      syncURL();
+      showPage("explore");
+    };
+  });
+}
+
+
+/* 4. CATEGORY × HUMAN-CHECK HEAT MAP */
+
+function renderHeatmap() {
+  const categories = ["C1","C2","C3","C4","C5"];
+  const checks = ["yes","no"];
+
+  const values = categories.map(c =>
+    checks.map(h =>
+      filtered.filter(d =>
+        d.category === c &&
+        String(d.human_checked || "").toLowerCase() === h
+      ).length
+    )
+  );
+
+  const max = Math.max(1, ...values.flat());
+
+  const width = 620;
+  const cellW = 180;
+  const cellH = 48;
+
+  const yesLabel = lang === "en"
+    ? "Human checked: Yes"
+    : "已人工核對";
+
+  const noLabel = lang === "en"
+    ? "Human checked: No"
+    : "未經人工核對";
+
+  let svg = `
+    <svg viewBox="0 0 ${width} 330"
+      role="img"
+      aria-label="Category and human-check heat map">
+
+      <text x="160" y="22"
+        font-size="12" fill="#657184">
+        ${yesLabel}
+      </text>
+
+      <text x="370" y="22"
+        font-size="12" fill="#657184">
+        ${noLabel}
+      </text>
+  `;
+
+  categories.forEach((category,i) => {
+    svg += `
+      <text x="35" y="${70+i*cellH}"
+        font-size="13" fill="#18212f">
+        ${category}
+      </text>
+    `;
+
+    checks.forEach((check,j) => {
+      const value = values[i][j];
+      const x = 90 + j * 210;
+      const y = 42 + i * cellH;
+      const opacity = .12 + .78 * value / max;
+
+      svg += `
+        <g class="clickable"
+          data-cat="${category}"
+          data-check="${check}">
+
+          <rect x="${x}" y="${y}"
+            width="${cellW}" height="35"
+            rx="5"
+            fill="#477d9c"
+            fill-opacity="${opacity}"/>
+
+          <text x="${x+cellW/2}" y="${y+23}"
+            text-anchor="middle"
+            font-size="14"
+            fill="${opacity>.58 ? "white" : "#18212f"}">
+            ${value}
+          </text>
+
+        </g>
+      `;
+    });
+  });
+
+  svg += "</svg>";
+
+  $("heatmap").innerHTML = svg;
+
+  $("heatmap").querySelectorAll("[data-cat]").forEach(g => {
+    g.onclick = () => {
+      $("cat").value = g.dataset.cat;
+      $("checked").value = g.dataset.check;
+      page = 0;
+      syncURL();
+      showPage("explore");
+    };
+  });
+}
+
+
+/* CORPUS TABLE */
+
+function renderTable() {
+  const arr = [...filtered].sort((a,b) =>
+    String(a[sortKey]).localeCompare(
+      String(b[sortKey]),
+      undefined,
+      {numeric:true}
+    ) * (sortAsc ? 1 : -1)
+  );
+
+  const pages = Math.max(1, Math.ceil(arr.length / pageSize));
+
+  page = Math.min(page, pages - 1);
+
+  const slice = arr.slice(
+    page * pageSize,
+    (page + 1) * pageSize
+  );
+
+  $("tbody").innerHTML = slice.map(d => {
+    const checkedText =
+      String(d.human_checked || "").toLowerCase() === "yes"
+        ? translations[lang].yes
+        : translations[lang].no;
+
+    return `
+      <tr>
+        <td>${esc(d.source_text)}</td>
+        <td>${esc(d.target_text)}</td>
+        <td><span class="pill">${esc(d.category)}</span></td>
+        <td>${esc(checkedText)}</td>
+      </tr>
+    `;
+  }).join("") || `
+    <tr>
+      <td colspan="4">${translations[lang].noRecords}</td>
+    </tr>
+  `;
+
+  const start = arr.length ? page * pageSize + 1 : 0;
+  const end = Math.min((page+1)*pageSize, arr.length);
+
+  $("tableCount").textContent =
+    `${translations[lang].showing} ${start}–${end} ` +
+    `${translations[lang].of} ${arr.length} · ` +
+    `${translations[lang].page} ${page+1}/${pages}`;
+
+  $("prev").disabled = page === 0;
+  $("next").disabled = page >= pages - 1;
+}
+
+
+/* CSV EXPORT */
+
+function exportCSV() {
+  const rows = [
+    ["source_text","target_text","source","category","human_checked"],
+    ...filtered.map(d => [
+      d.source_text,
+      d.target_text,
+      d.source,
+      d.category,
+      d.human_checked
+    ])
+  ];
+
+  const csv = rows.map(row =>
+    row.map(value =>
+      '"' + String(value ?? "").replace(/"/g,'""') + '"'
+    ).join(",")
+  ).join("\r\n");
+
+  download(
+    "hk_street_names_filtered.csv",
+    "\ufeff" + csv,
+    "text/csv;charset=utf-8"
+  );
+}
+
+
+function download(name,content,type) {
+  const a = document.createElement("a");
+  const url = URL.createObjectURL(
+    new Blob([content],{type})
+  );
+
+  a.href = url;
+  a.download = name;
+  a.click();
+
+  URL.revokeObjectURL(url);
+}
+
+
 init();
-</script></body></html>
+
+</script>
+
+</body>
+</html>
